@@ -1,0 +1,2001 @@
+HSC_Percentage,MHTCET_Percentile,JEE_Percentile,Preferred_Branch,State,Predicted_College
+85,87.9,67.07,Civil Engineering,Andhra Pradesh,PES University
+94,74.56,60.78,Artificial Intelligence and Data Science,Karnataka,Jadavpur University
+72,82.64,90.68,Chemical Engineering,Rajasthan,Shiv Nadar University
+94,60.25,60.85,Electrical Engineering,Gujarat,Manipal Institute of Technology
+94,62.47,77.1,Mechanical Engineering,Madhya Pradesh,IIT Bombay
+83,81.41,98.4,Chemical Engineering,Tamil Nadu,IIT Kharagpur
+58,82.64,57.39,Mechanical Engineering,Karnataka,Jadavpur University
+73,90.05,97.03,Computer Science and Engineering,Karnataka,IIT Bombay
+57,65.28,59.14,Information Technology,Andhra Pradesh,Anna University
+56,80.52,78.37,Civil Engineering,Maharashtra,VJTI Mumbai
+85,67.78,68.85,Chemical Engineering,Andhra Pradesh,IIT Kanpur
+67,63.73,98.24,Mechanical Engineering,Maharashtra,IIT Bombay
+52,76.42,63.67,Electronics and Telecommunication,Madhya Pradesh,PES University
+77,66.53,69.98,Artificial Intelligence and Data Science,West Bengal,IIT Bombay
+55,68.87,99.13,Computer Science and Engineering,Delhi,PES University
+93,72.7,76.82,Electronics and Telecommunication,Karnataka,BITS Pilani
+93,70.37,75.13,Civil Engineering,Andhra Pradesh,VJTI Mumbai
+70,63.5,62.89,Mechanical Engineering,Karnataka,IIT Kanpur
+77,63.6,85.06,Civil Engineering,Gujarat,Shiv Nadar University
+89,67.73,50.72,Mechanical Engineering,Tamil Nadu,Delhi Technological University
+50,62.02,52.48,Computer Science and Engineering,Madhya Pradesh,COEP Pune
+85,85.05,79.96,Electrical Engineering,Uttar Pradesh,Shiv Nadar University
+70,71.49,67.08,Artificial Intelligence and Data Science,West Bengal,Delhi Technological University
+92,71.19,97.66,Computer Science and Engineering,Tamil Nadu,IIT Bombay
+84,73.28,95.15,Artificial Intelligence and Data Science,Madhya Pradesh,IIT Delhi
+62,86.51,85.68,Mechanical Engineering,Andhra Pradesh,MIT Pune
+98,94.82,90.9,Mechanical Engineering,Rajasthan,SRM University
+59,90.36,83.36,Artificial Intelligence and Data Science,Madhya Pradesh,COEP Pune
+93,89.09,56.28,Chemical Engineering,Delhi,IIT Kharagpur
+96,79.37,88.27,Mechanical Engineering,Rajasthan,BITS Pilani
+59,87.75,60.51,Artificial Intelligence and Data Science,Uttar Pradesh,SRM University
+95,82.1,66.17,Electronics and Telecommunication,Karnataka,Manipal Institute of Technology
+62,68.65,90.95,Chemical Engineering,Gujarat,VJTI Mumbai
+86,68.34,76.82,Computer Science and Engineering,Gujarat,Manipal Institute of Technology
+87,71.85,92.99,Electronics and Telecommunication,Rajasthan,Shiv Nadar University
+73,96.42,60.65,Mechanical Engineering,Tamil Nadu,COEP Pune
+51,81.89,80.38,Artificial Intelligence and Data Science,Gujarat,MIT Pune
+71,89.35,54.19,Mechanical Engineering,Gujarat,IIIT Hyderabad
+66,73.86,82.15,Information Technology,Rajasthan,IIT Kanpur
+85,76.3,88.12,Mechanical Engineering,Andhra Pradesh,COEP Pune
+63,65.02,79.24,Mechanical Engineering,Gujarat,COEP Pune
+59,66.85,63.31,Computer Science and Engineering,Rajasthan,SRM University
+84,93.09,51.57,Computer Science and Engineering,West Bengal,VJTI Mumbai
+74,83.39,55.97,Mechanical Engineering,Tamil Nadu,BITS Pilani
+52,73.5,81.11,Mechanical Engineering,West Bengal,IIT Kanpur
+96,92.11,96.71,Computer Science and Engineering,Maharashtra,Shiv Nadar University
+87,69.86,60.32,Civil Engineering,Madhya Pradesh,MIT Pune
+66,99.03,86.74,Electronics and Telecommunication,Karnataka,Manipal Institute of Technology
+61,73.79,93.31,Mechanical Engineering,Uttar Pradesh,VJTI Mumbai
+73,73.49,76.04,Electrical Engineering,Gujarat,IIT Kharagpur
+78,72.47,83.46,Electronics and Telecommunication,Karnataka,VNIT Nagpur
+92,64.88,90.74,Artificial Intelligence and Data Science,Tamil Nadu,MIT Pune
+74,64.44,63.03,Information Technology,Maharashtra,Jadavpur University
+85,85.92,64.84,Electrical Engineering,Madhya Pradesh,COEP Pune
+75,95.0,50.03,Electronics and Telecommunication,Delhi,IIT Bombay
+87,91.61,98.15,Mechanical Engineering,Tamil Nadu,NIT Surathkal
+50,65.64,95.87,Electrical Engineering,Delhi,MIT Pune
+69,81.82,88.22,Chemical Engineering,Madhya Pradesh,COEP Pune
+77,64.22,53.95,Computer Science and Engineering,Maharashtra,NIT Trichy
+65,61.81,72.37,Electronics and Telecommunication,Uttar Pradesh,VJTI Mumbai
+96,86.25,55.09,Mechanical Engineering,Gujarat,IIT Kharagpur
+66,81.4,50.8,Computer Science and Engineering,Maharashtra,IIT Delhi
+89,63.28,80.8,Computer Science and Engineering,Karnataka,Delhi Technological University
+77,61.4,98.03,Chemical Engineering,Andhra Pradesh,NIT Surathkal
+61,99.58,95.13,Electronics and Telecommunication,Maharashtra,PES University
+76,61.2,84.83,Information Technology,Tamil Nadu,VJTI Mumbai
+91,77.78,54.83,Electrical Engineering,West Bengal,IIT Kanpur
+96,80.18,63.71,Electronics and Telecommunication,Rajasthan,BITS Pilani
+79,64.69,66.0,Electronics and Telecommunication,Tamil Nadu,Anna University
+90,66.76,88.15,Civil Engineering,Madhya Pradesh,IIT Delhi
+83,74.07,90.1,Artificial Intelligence and Data Science,Tamil Nadu,Delhi Technological University
+86,90.46,69.25,Mechanical Engineering,Maharashtra,IIT Kanpur
+55,80.28,70.89,Mechanical Engineering,Andhra Pradesh,Shiv Nadar University
+56,85.51,52.23,Electrical Engineering,Uttar Pradesh,IIT Kanpur
+81,99.4,64.45,Mechanical Engineering,Maharashtra,Shiv Nadar University
+81,90.71,72.56,Civil Engineering,Tamil Nadu,Anna University
+74,77.37,55.85,Electronics and Telecommunication,Andhra Pradesh,IIT Bombay
+82,77.85,72.66,Electrical Engineering,Rajasthan,IIT Delhi
+56,84.74,92.65,Mechanical Engineering,Maharashtra,NIT Surathkal
+61,86.61,79.06,Mechanical Engineering,Gujarat,BITS Pilani
+65,80.02,53.95,Artificial Intelligence and Data Science,Maharashtra,NIT Surathkal
+65,85.79,59.58,Artificial Intelligence and Data Science,Tamil Nadu,IIT Madras
+92,60.94,73.72,Computer Science and Engineering,West Bengal,Manipal Institute of Technology
+85,77.18,68.07,Electronics and Telecommunication,Andhra Pradesh,Manipal Institute of Technology
+62,71.15,67.93,Artificial Intelligence and Data Science,Gujarat,IIT Delhi
+56,65.17,76.46,Information Technology,Gujarat,Delhi Technological University
+85,63.98,79.21,Artificial Intelligence and Data Science,Madhya Pradesh,IIT Bombay
+96,84.12,89.84,Mechanical Engineering,West Bengal,NIT Surathkal
+58,80.94,67.04,Chemical Engineering,Uttar Pradesh,IIT Bombay
+81,70.14,90.27,Electronics and Telecommunication,Karnataka,Anna University
+60,78.83,66.93,Civil Engineering,West Bengal,Anna University
+57,79.68,52.77,Civil Engineering,Madhya Pradesh,IIT Delhi
+82,67.8,77.7,Chemical Engineering,Delhi,IIT Madras
+72,86.08,79.39,Electrical Engineering,Maharashtra,Anna University
+74,91.23,96.72,Civil Engineering,Gujarat,IIT Kanpur
+57,91.65,86.3,Artificial Intelligence and Data Science,Andhra Pradesh,IIT Madras
+94,84.09,95.88,Computer Science and Engineering,West Bengal,Anna University
+71,80.46,95.41,Civil Engineering,West Bengal,Shiv Nadar University
+53,62.44,80.22,Chemical Engineering,Tamil Nadu,VJTI Mumbai
+89,71.51,76.38,Civil Engineering,Gujarat,COEP Pune
+52,63.73,77.87,Information Technology,Delhi,Jadavpur University
+78,98.54,98.91,Civil Engineering,Delhi,BITS Pilani
+90,65.4,88.65,Artificial Intelligence and Data Science,Uttar Pradesh,Shiv Nadar University
+78,66.07,55.31,Electronics and Telecommunication,Karnataka,Shiv Nadar University
+83,95.57,88.91,Electronics and Telecommunication,Rajasthan,SRM University
+83,97.75,58.53,Chemical Engineering,West Bengal,IIT Delhi
+77,90.63,72.36,Electronics and Telecommunication,Andhra Pradesh,Anna University
+62,60.22,60.52,Computer Science and Engineering,West Bengal,IIIT Hyderabad
+64,60.05,84.47,Mechanical Engineering,Andhra Pradesh,Jadavpur University
+72,75.12,93.86,Electronics and Telecommunication,Gujarat,IIT Madras
+93,65.73,64.52,Mechanical Engineering,Delhi,Shiv Nadar University
+75,60.74,54.1,Computer Science and Engineering,Delhi,Manipal Institute of Technology
+53,78.56,64.92,Artificial Intelligence and Data Science,Rajasthan,BITS Pilani
+75,97.71,83.61,Civil Engineering,Tamil Nadu,IIIT Hyderabad
+89,72.95,66.43,Information Technology,Delhi,IIT Madras
+58,86.44,63.9,Mechanical Engineering,Maharashtra,Delhi Technological University
+54,86.08,59.22,Artificial Intelligence and Data Science,Gujarat,IIT Delhi
+81,70.04,74.87,Artificial Intelligence and Data Science,Tamil Nadu,IIT Kanpur
+69,86.01,63.79,Electronics and Telecommunication,Tamil Nadu,Jadavpur University
+99,68.49,86.54,Electrical Engineering,Karnataka,IIT Madras
+60,64.88,53.83,Electronics and Telecommunication,Gujarat,NIT Trichy
+64,88.05,83.2,Artificial Intelligence and Data Science,Karnataka,PES University
+81,64.54,61.88,Computer Science and Engineering,Andhra Pradesh,MIT Pune
+77,99.87,74.46,Chemical Engineering,Rajasthan,IIT Madras
+71,67.34,64.3,Information Technology,Delhi,BITS Pilani
+90,83.76,86.13,Electrical Engineering,Uttar Pradesh,PES University
+66,76.45,97.26,Mechanical Engineering,West Bengal,Jadavpur University
+75,65.05,95.84,Artificial Intelligence and Data Science,Uttar Pradesh,IIIT Hyderabad
+93,61.11,79.17,Electrical Engineering,Delhi,PES University
+56,84.9,73.13,Electrical Engineering,West Bengal,VNIT Nagpur
+91,92.26,90.91,Mechanical Engineering,Delhi,IIT Bombay
+75,93.67,84.16,Mechanical Engineering,Gujarat,COEP Pune
+74,79.3,59.18,Chemical Engineering,Uttar Pradesh,Manipal Institute of Technology
+59,91.09,91.04,Information Technology,Uttar Pradesh,Shiv Nadar University
+94,86.91,71.44,Electronics and Telecommunication,Maharashtra,IIT Kanpur
+68,88.96,59.45,Chemical Engineering,Delhi,Delhi Technological University
+60,79.7,64.09,Civil Engineering,Karnataka,VJTI Mumbai
+62,85.33,63.37,Information Technology,West Bengal,MIT Pune
+57,92.21,75.96,Civil Engineering,Karnataka,IIIT Hyderabad
+89,75.91,61.72,Civil Engineering,Karnataka,IIT Kharagpur
+53,92.23,56.18,Electrical Engineering,Rajasthan,MIT Pune
+96,83.67,56.18,Electrical Engineering,Rajasthan,IIIT Hyderabad
+80,66.63,79.16,Computer Science and Engineering,Tamil Nadu,VNIT Nagpur
+77,60.99,86.73,Electrical Engineering,Gujarat,COEP Pune
+60,74.51,66.07,Mechanical Engineering,Madhya Pradesh,SRM University
+92,81.86,51.73,Electrical Engineering,Tamil Nadu,NIT Trichy
+50,93.58,56.36,Artificial Intelligence and Data Science,Karnataka,SRM University
+98,65.1,95.73,Civil Engineering,Tamil Nadu,IIT Delhi
+96,92.0,74.67,Information Technology,Gujarat,IIT Kharagpur
+87,94.51,72.67,Electrical Engineering,Uttar Pradesh,IIT Kharagpur
+73,66.03,51.9,Information Technology,Tamil Nadu,SRM University
+96,94.06,86.42,Electrical Engineering,Andhra Pradesh,IIT Delhi
+80,99.65,76.4,Electrical Engineering,Karnataka,IIT Bombay
+90,89.07,60.1,Civil Engineering,Gujarat,BITS Pilani
+95,91.38,55.5,Artificial Intelligence and Data Science,Delhi,Delhi Technological University
+99,99.77,69.17,Chemical Engineering,Andhra Pradesh,VNIT Nagpur
+75,84.21,91.85,Artificial Intelligence and Data Science,Rajasthan,VNIT Nagpur
+98,72.31,93.26,Mechanical Engineering,Karnataka,Manipal Institute of Technology
+99,93.49,80.14,Civil Engineering,Delhi,PES University
+54,84.57,86.37,Mechanical Engineering,Uttar Pradesh,IIIT Hyderabad
+69,83.24,55.76,Computer Science and Engineering,Uttar Pradesh,IIT Madras
+90,70.14,79.4,Artificial Intelligence and Data Science,Rajasthan,VNIT Nagpur
+60,90.25,83.34,Mechanical Engineering,Uttar Pradesh,Shiv Nadar University
+82,63.27,60.03,Electronics and Telecommunication,Maharashtra,Anna University
+99,96.96,94.0,Chemical Engineering,Gujarat,Anna University
+87,73.03,59.75,Electrical Engineering,Uttar Pradesh,IIT Madras
+76,65.11,65.67,Information Technology,Uttar Pradesh,IIT Madras
+83,77.69,81.02,Artificial Intelligence and Data Science,Delhi,COEP Pune
+64,61.7,81.91,Chemical Engineering,Uttar Pradesh,Shiv Nadar University
+81,87.38,84.96,Electrical Engineering,Andhra Pradesh,NIT Trichy
+70,96.1,55.6,Electrical Engineering,Tamil Nadu,SRM University
+95,93.48,92.46,Chemical Engineering,Delhi,NIT Surathkal
+54,65.09,76.64,Civil Engineering,Karnataka,Manipal Institute of Technology
+55,65.05,73.56,Artificial Intelligence and Data Science,West Bengal,Delhi Technological University
+87,92.53,99.05,Civil Engineering,Maharashtra,VJTI Mumbai
+71,96.96,87.01,Chemical Engineering,Andhra Pradesh,BITS Pilani
+67,78.42,55.9,Civil Engineering,Tamil Nadu,IIT Kharagpur
+63,79.95,87.82,Mechanical Engineering,West Bengal,VNIT Nagpur
+59,72.73,54.76,Electronics and Telecommunication,Uttar Pradesh,Shiv Nadar University
+95,95.76,51.37,Chemical Engineering,Maharashtra,VNIT Nagpur
+62,85.79,70.18,Chemical Engineering,Delhi,IIIT Hyderabad
+80,71.53,99.67,Computer Science and Engineering,Maharashtra,Delhi Technological University
+79,71.95,58.74,Artificial Intelligence and Data Science,Rajasthan,Delhi Technological University
+52,95.64,83.63,Information Technology,Karnataka,VJTI Mumbai
+79,60.55,58.67,Computer Science and Engineering,Madhya Pradesh,IIT Madras
+55,72.91,86.23,Computer Science and Engineering,Andhra Pradesh,IIT Madras
+78,82.17,75.26,Chemical Engineering,West Bengal,IIT Madras
+57,65.93,83.99,Mechanical Engineering,Gujarat,BITS Pilani
+93,63.68,60.14,Mechanical Engineering,Maharashtra,Manipal Institute of Technology
+94,92.6,87.27,Electronics and Telecommunication,Delhi,VJTI Mumbai
+92,95.77,99.77,Electronics and Telecommunication,Madhya Pradesh,IIIT Hyderabad
+93,92.94,83.28,Mechanical Engineering,Rajasthan,IIT Madras
+82,95.94,74.67,Information Technology,Delhi,BITS Pilani
+66,82.12,96.15,Artificial Intelligence and Data Science,Karnataka,VJTI Mumbai
+97,92.48,50.79,Civil Engineering,Delhi,PES University
+60,75.36,86.49,Electrical Engineering,Uttar Pradesh,MIT Pune
+62,86.64,94.43,Information Technology,Delhi,Manipal Institute of Technology
+99,99.54,53.08,Computer Science and Engineering,Delhi,Jadavpur University
+60,69.03,72.5,Electronics and Telecommunication,Gujarat,Delhi Technological University
+80,75.59,60.23,Mechanical Engineering,Karnataka,IIT Kanpur
+77,79.2,78.32,Chemical Engineering,Andhra Pradesh,Jadavpur University
+93,65.52,82.47,Chemical Engineering,Madhya Pradesh,MIT Pune
+55,63.24,65.13,Information Technology,Uttar Pradesh,VJTI Mumbai
+90,93.18,72.99,Chemical Engineering,Karnataka,MIT Pune
+65,99.06,63.96,Artificial Intelligence and Data Science,Madhya Pradesh,Shiv Nadar University
+53,76.18,68.47,Information Technology,West Bengal,NIT Surathkal
+84,63.51,57.98,Computer Science and Engineering,Andhra Pradesh,IIT Bombay
+97,62.63,94.27,Information Technology,Uttar Pradesh,Anna University
+75,95.64,50.5,Computer Science and Engineering,Gujarat,VJTI Mumbai
+61,78.55,94.11,Electrical Engineering,Delhi,VNIT Nagpur
+60,72.8,78.58,Mechanical Engineering,West Bengal,IIT Madras
+86,79.05,66.58,Electrical Engineering,West Bengal,PES University
+74,72.73,86.15,Electronics and Telecommunication,West Bengal,IIT Kanpur
+67,79.56,75.38,Computer Science and Engineering,Gujarat,Anna University
+68,94.37,74.95,Computer Science and Engineering,West Bengal,COEP Pune
+72,83.69,55.51,Civil Engineering,Gujarat,SRM University
+87,87.78,69.47,Electronics and Telecommunication,Madhya Pradesh,Manipal Institute of Technology
+67,74.58,62.05,Mechanical Engineering,Delhi,BITS Pilani
+75,89.53,50.78,Information Technology,West Bengal,VJTI Mumbai
+55,86.66,68.0,Computer Science and Engineering,West Bengal,IIT Madras
+53,64.78,54.49,Electrical Engineering,Delhi,IIT Kharagpur
+93,82.9,62.84,Electrical Engineering,Uttar Pradesh,VNIT Nagpur
+78,70.27,54.62,Mechanical Engineering,Gujarat,IIT Kanpur
+83,92.16,55.05,Electrical Engineering,Rajasthan,Shiv Nadar University
+66,77.03,59.95,Electrical Engineering,Delhi,NIT Surathkal
+92,99.78,99.98,Electronics and Telecommunication,Gujarat,IIT Madras
+92,63.7,50.11,Artificial Intelligence and Data Science,Tamil Nadu,NIT Surathkal
+65,91.21,81.93,Electrical Engineering,Madhya Pradesh,Shiv Nadar University
+51,86.94,57.06,Civil Engineering,Delhi,VJTI Mumbai
+83,90.69,96.02,Electrical Engineering,Rajasthan,Jadavpur University
+57,72.3,54.68,Civil Engineering,Rajasthan,Manipal Institute of Technology
+62,79.68,97.74,Information Technology,Rajasthan,Manipal Institute of Technology
+91,91.85,80.54,Mechanical Engineering,Rajasthan,VNIT Nagpur
+57,69.3,50.06,Mechanical Engineering,Delhi,IIT Kharagpur
+79,69.04,94.69,Computer Science and Engineering,Rajasthan,MIT Pune
+81,82.04,76.08,Electrical Engineering,West Bengal,Manipal Institute of Technology
+85,80.94,63.13,Computer Science and Engineering,Tamil Nadu,IIT Delhi
+96,71.29,88.36,Chemical Engineering,Gujarat,VJTI Mumbai
+79,71.92,96.32,Electronics and Telecommunication,Madhya Pradesh,NIT Trichy
+50,71.11,74.18,Computer Science and Engineering,Maharashtra,Shiv Nadar University
+92,90.85,65.77,Chemical Engineering,Madhya Pradesh,VJTI Mumbai
+88,86.07,89.44,Artificial Intelligence and Data Science,Karnataka,IIT Bombay
+66,93.29,84.08,Electrical Engineering,Tamil Nadu,MIT Pune
+69,99.01,94.43,Computer Science and Engineering,Rajasthan,Jadavpur University
+73,78.96,84.62,Information Technology,Andhra Pradesh,VNIT Nagpur
+99,62.67,62.17,Mechanical Engineering,Uttar Pradesh,NIT Surathkal
+71,61.92,96.57,Electronics and Telecommunication,Rajasthan,Manipal Institute of Technology
+78,71.82,55.24,Computer Science and Engineering,West Bengal,IIT Delhi
+71,97.29,63.39,Computer Science and Engineering,Maharashtra,IIT Kharagpur
+93,80.92,76.0,Chemical Engineering,Karnataka,Shiv Nadar University
+58,70.87,78.28,Artificial Intelligence and Data Science,Rajasthan,IIT Kharagpur
+86,75.96,50.77,Chemical Engineering,Tamil Nadu,VJTI Mumbai
+59,83.94,89.02,Artificial Intelligence and Data Science,West Bengal,VJTI Mumbai
+85,86.11,68.08,Computer Science and Engineering,Maharashtra,COEP Pune
+86,66.16,70.32,Electrical Engineering,Andhra Pradesh,VJTI Mumbai
+77,99.07,90.46,Electrical Engineering,Tamil Nadu,NIT Trichy
+77,81.79,68.96,Artificial Intelligence and Data Science,Rajasthan,MIT Pune
+91,65.43,52.36,Computer Science and Engineering,Gujarat,PES University
+92,95.74,58.82,Civil Engineering,Delhi,COEP Pune
+70,62.98,97.79,Civil Engineering,Karnataka,Shiv Nadar University
+73,96.3,53.52,Computer Science and Engineering,Tamil Nadu,IIT Delhi
+91,99.85,67.74,Mechanical Engineering,Delhi,BITS Pilani
+89,88.01,75.15,Chemical Engineering,Delhi,IIT Madras
+51,90.81,74.66,Information Technology,Karnataka,Shiv Nadar University
+57,73.49,50.2,Chemical Engineering,Rajasthan,VJTI Mumbai
+97,97.65,75.05,Chemical Engineering,West Bengal,Jadavpur University
+76,81.18,69.18,Civil Engineering,Maharashtra,Anna University
+71,89.29,98.59,Chemical Engineering,Uttar Pradesh,Jadavpur University
+86,96.96,57.96,Chemical Engineering,West Bengal,VJTI Mumbai
+76,99.0,67.7,Computer Science and Engineering,Delhi,BITS Pilani
+78,93.32,70.97,Computer Science and Engineering,Tamil Nadu,VJTI Mumbai
+52,72.12,69.53,Computer Science and Engineering,Karnataka,SRM University
+93,98.65,83.28,Information Technology,Maharashtra,BITS Pilani
+62,85.12,60.77,Electronics and Telecommunication,West Bengal,MIT Pune
+94,97.22,61.05,Computer Science and Engineering,Delhi,NIT Trichy
+59,87.04,86.45,Information Technology,Uttar Pradesh,VNIT Nagpur
+85,72.29,75.01,Information Technology,Tamil Nadu,Anna University
+58,74.8,70.75,Electronics and Telecommunication,Delhi,VJTI Mumbai
+76,82.01,58.46,Mechanical Engineering,Gujarat,IIIT Hyderabad
+83,91.59,59.37,Chemical Engineering,Uttar Pradesh,IIT Kharagpur
+50,72.72,50.53,Mechanical Engineering,West Bengal,Delhi Technological University
+81,83.18,54.57,Electronics and Telecommunication,West Bengal,COEP Pune
+74,73.82,77.84,Electrical Engineering,Tamil Nadu,VNIT Nagpur
+78,92.62,94.58,Information Technology,Delhi,SRM University
+56,78.66,64.36,Electronics and Telecommunication,Karnataka,SRM University
+98,63.07,66.38,Mechanical Engineering,Uttar Pradesh,IIT Kharagpur
+52,66.64,55.78,Chemical Engineering,Gujarat,IIT Bombay
+69,62.44,69.43,Mechanical Engineering,Karnataka,Jadavpur University
+69,79.97,51.86,Artificial Intelligence and Data Science,Andhra Pradesh,IIT Kharagpur
+79,64.25,95.87,Computer Science and Engineering,Delhi,IIIT Hyderabad
+84,64.56,83.65,Computer Science and Engineering,Rajasthan,Manipal Institute of Technology
+84,97.63,99.53,Computer Science and Engineering,Madhya Pradesh,Jadavpur University
+98,94.9,94.13,Artificial Intelligence and Data Science,Madhya Pradesh,Jadavpur University
+88,78.08,73.64,Information Technology,Gujarat,BITS Pilani
+76,99.42,75.98,Civil Engineering,Karnataka,MIT Pune
+75,60.01,59.53,Chemical Engineering,Gujarat,IIT Delhi
+63,84.55,73.1,Information Technology,Gujarat,Shiv Nadar University
+66,84.65,95.14,Mechanical Engineering,Karnataka,IIT Kharagpur
+67,78.29,52.54,Information Technology,Gujarat,BITS Pilani
+94,75.87,93.17,Chemical Engineering,West Bengal,IIT Delhi
+78,78.21,67.04,Electrical Engineering,Maharashtra,COEP Pune
+69,76.59,94.97,Electrical Engineering,Gujarat,MIT Pune
+76,89.21,97.03,Electrical Engineering,Rajasthan,VNIT Nagpur
+67,65.41,83.54,Chemical Engineering,Andhra Pradesh,Anna University
+53,67.9,83.21,Electrical Engineering,Andhra Pradesh,BITS Pilani
+50,67.22,72.63,Information Technology,Andhra Pradesh,IIT Kharagpur
+99,70.5,91.77,Chemical Engineering,Madhya Pradesh,VJTI Mumbai
+50,81.01,98.07,Information Technology,Rajasthan,Jadavpur University
+75,64.45,88.75,Electronics and Telecommunication,Uttar Pradesh,Jadavpur University
+94,94.72,81.09,Electrical Engineering,Gujarat,VJTI Mumbai
+69,71.89,80.33,Chemical Engineering,Karnataka,MIT Pune
+72,66.5,92.47,Electrical Engineering,Rajasthan,IIT Bombay
+59,87.02,77.05,Chemical Engineering,Delhi,NIT Surathkal
+60,61.52,90.18,Artificial Intelligence and Data Science,Maharashtra,Manipal Institute of Technology
+90,84.79,75.44,Information Technology,Karnataka,Jadavpur University
+90,87.92,53.12,Computer Science and Engineering,Madhya Pradesh,Jadavpur University
+54,68.59,69.19,Artificial Intelligence and Data Science,Andhra Pradesh,Manipal Institute of Technology
+50,61.68,72.22,Electronics and Telecommunication,Delhi,Manipal Institute of Technology
+66,74.54,57.08,Computer Science and Engineering,Gujarat,VNIT Nagpur
+71,63.94,55.12,Information Technology,Tamil Nadu,IIT Madras
+83,64.66,76.77,Computer Science and Engineering,Gujarat,Manipal Institute of Technology
+94,70.17,54.26,Electronics and Telecommunication,Gujarat,Shiv Nadar University
+90,71.82,65.14,Electronics and Telecommunication,Delhi,MIT Pune
+78,81.19,87.22,Electrical Engineering,Karnataka,BITS Pilani
+53,87.13,98.21,Chemical Engineering,West Bengal,NIT Trichy
+54,83.7,85.89,Mechanical Engineering,Karnataka,MIT Pune
+60,65.93,99.62,Mechanical Engineering,West Bengal,NIT Surathkal
+70,66.88,84.91,Electronics and Telecommunication,Maharashtra,IIT Madras
+84,95.14,64.69,Electronics and Telecommunication,Delhi,IIT Delhi
+61,82.33,83.6,Computer Science and Engineering,Gujarat,NIT Surathkal
+75,94.79,85.1,Electrical Engineering,Maharashtra,Anna University
+68,74.86,68.58,Electrical Engineering,Karnataka,BITS Pilani
+94,84.57,50.89,Computer Science and Engineering,Uttar Pradesh,MIT Pune
+56,80.94,85.15,Electrical Engineering,West Bengal,VNIT Nagpur
+96,72.76,51.08,Chemical Engineering,Karnataka,PES University
+56,78.79,81.55,Mechanical Engineering,Maharashtra,NIT Surathkal
+75,80.09,58.18,Information Technology,Maharashtra,COEP Pune
+89,68.03,78.27,Information Technology,Karnataka,COEP Pune
+54,72.6,75.19,Chemical Engineering,Maharashtra,IIT Kanpur
+70,91.65,50.68,Civil Engineering,West Bengal,Delhi Technological University
+63,96.62,68.14,Computer Science and Engineering,Madhya Pradesh,Delhi Technological University
+53,74.39,80.05,Computer Science and Engineering,Madhya Pradesh,Anna University
+72,72.28,92.42,Artificial Intelligence and Data Science,Andhra Pradesh,COEP Pune
+91,67.81,94.42,Computer Science and Engineering,Tamil Nadu,IIT Kanpur
+69,87.13,74.19,Electrical Engineering,Rajasthan,NIT Surathkal
+64,72.92,86.41,Civil Engineering,Rajasthan,VNIT Nagpur
+99,99.5,65.82,Artificial Intelligence and Data Science,Maharashtra,Anna University
+94,73.02,67.11,Electronics and Telecommunication,Andhra Pradesh,Jadavpur University
+78,75.76,59.72,Electrical Engineering,Maharashtra,PES University
+57,84.13,78.09,Civil Engineering,Tamil Nadu,IIT Madras
+90,92.06,65.73,Mechanical Engineering,West Bengal,Delhi Technological University
+97,78.78,54.22,Mechanical Engineering,Andhra Pradesh,Shiv Nadar University
+68,76.9,84.24,Computer Science and Engineering,Karnataka,IIT Kharagpur
+97,99.82,85.38,Information Technology,Delhi,PES University
+88,60.42,68.0,Artificial Intelligence and Data Science,Delhi,PES University
+95,95.79,53.84,Civil Engineering,West Bengal,IIT Kanpur
+77,65.96,71.31,Computer Science and Engineering,Madhya Pradesh,NIT Surathkal
+95,91.43,72.11,Mechanical Engineering,Andhra Pradesh,SRM University
+76,84.71,83.43,Information Technology,Karnataka,Shiv Nadar University
+53,73.67,65.77,Mechanical Engineering,Gujarat,COEP Pune
+64,94.95,84.12,Artificial Intelligence and Data Science,Madhya Pradesh,IIT Kharagpur
+84,60.52,93.57,Chemical Engineering,Gujarat,Anna University
+86,69.07,61.87,Artificial Intelligence and Data Science,Uttar Pradesh,PES University
+50,82.67,98.94,Information Technology,Madhya Pradesh,NIT Trichy
+52,74.06,69.31,Computer Science and Engineering,Andhra Pradesh,NIT Surathkal
+96,84.41,63.36,Mechanical Engineering,Gujarat,COEP Pune
+73,60.96,71.07,Artificial Intelligence and Data Science,Madhya Pradesh,Manipal Institute of Technology
+76,64.66,54.72,Chemical Engineering,Gujarat,VNIT Nagpur
+89,65.08,56.28,Computer Science and Engineering,Rajasthan,IIT Kharagpur
+85,67.57,70.72,Computer Science and Engineering,Delhi,Delhi Technological University
+83,78.37,88.11,Mechanical Engineering,Uttar Pradesh,MIT Pune
+78,90.08,95.01,Civil Engineering,Delhi,IIT Kanpur
+73,96.21,83.23,Artificial Intelligence and Data Science,Delhi,BITS Pilani
+73,93.41,55.26,Computer Science and Engineering,West Bengal,Anna University
+91,67.87,83.59,Electrical Engineering,Andhra Pradesh,IIT Madras
+53,77.64,81.77,Electronics and Telecommunication,Madhya Pradesh,IIT Bombay
+52,67.97,90.28,Mechanical Engineering,Tamil Nadu,NIT Trichy
+83,70.58,91.25,Civil Engineering,Gujarat,IIIT Hyderabad
+98,80.14,93.4,Civil Engineering,Tamil Nadu,Delhi Technological University
+72,62.72,70.7,Civil Engineering,Andhra Pradesh,COEP Pune
+72,68.72,84.89,Chemical Engineering,Tamil Nadu,PES University
+94,97.41,63.41,Civil Engineering,Delhi,SRM University
+54,78.64,99.96,Computer Science and Engineering,Tamil Nadu,Delhi Technological University
+80,77.81,58.76,Computer Science and Engineering,West Bengal,Anna University
+90,60.58,50.51,Electronics and Telecommunication,Delhi,NIT Trichy
+55,69.89,57.44,Artificial Intelligence and Data Science,Tamil Nadu,COEP Pune
+86,94.64,88.79,Civil Engineering,Maharashtra,Anna University
+59,66.58,72.33,Information Technology,Rajasthan,PES University
+89,76.6,72.37,Electronics and Telecommunication,Andhra Pradesh,IIIT Hyderabad
+56,60.57,97.74,Mechanical Engineering,Gujarat,Jadavpur University
+88,79.13,95.97,Electrical Engineering,Gujarat,COEP Pune
+87,60.84,65.56,Information Technology,Maharashtra,NIT Surathkal
+70,92.78,60.45,Computer Science and Engineering,Tamil Nadu,IIT Delhi
+69,92.99,92.42,Computer Science and Engineering,West Bengal,Delhi Technological University
+52,91.5,95.29,Civil Engineering,West Bengal,COEP Pune
+71,71.33,77.07,Electrical Engineering,Tamil Nadu,Shiv Nadar University
+96,93.48,81.46,Civil Engineering,West Bengal,IIT Kanpur
+53,81.71,62.84,Electrical Engineering,Madhya Pradesh,IIT Delhi
+77,74.95,90.03,Electronics and Telecommunication,Tamil Nadu,NIT Trichy
+61,85.01,81.6,Computer Science and Engineering,Delhi,MIT Pune
+87,60.49,75.17,Artificial Intelligence and Data Science,Uttar Pradesh,VJTI Mumbai
+85,65.72,53.0,Computer Science and Engineering,Uttar Pradesh,BITS Pilani
+96,89.68,95.79,Information Technology,Madhya Pradesh,BITS Pilani
+90,69.76,80.77,Information Technology,Uttar Pradesh,IIT Bombay
+54,83.91,59.63,Mechanical Engineering,Karnataka,MIT Pune
+62,75.4,80.31,Electrical Engineering,Maharashtra,Shiv Nadar University
+72,94.18,83.87,Artificial Intelligence and Data Science,Delhi,IIT Delhi
+99,98.09,76.28,Computer Science and Engineering,Gujarat,IIIT Hyderabad
+79,95.33,85.9,Computer Science and Engineering,Delhi,Anna University
+86,70.82,79.07,Artificial Intelligence and Data Science,Maharashtra,BITS Pilani
+74,67.76,97.38,Chemical Engineering,Maharashtra,Anna University
+97,78.97,52.68,Electrical Engineering,Karnataka,IIIT Hyderabad
+76,60.29,55.31,Electrical Engineering,Andhra Pradesh,Manipal Institute of Technology
+63,61.03,58.68,Civil Engineering,Tamil Nadu,Shiv Nadar University
+97,82.13,84.5,Computer Science and Engineering,Rajasthan,IIIT Hyderabad
+96,80.81,82.27,Information Technology,Andhra Pradesh,IIT Kharagpur
+85,99.77,94.59,Electronics and Telecommunication,Andhra Pradesh,IIT Kharagpur
+88,68.07,86.64,Computer Science and Engineering,Madhya Pradesh,IIT Kharagpur
+65,70.32,75.41,Electronics and Telecommunication,Maharashtra,Anna University
+71,64.54,99.58,Artificial Intelligence and Data Science,West Bengal,Anna University
+70,96.69,63.3,Information Technology,Andhra Pradesh,Delhi Technological University
+70,91.1,91.65,Civil Engineering,Maharashtra,MIT Pune
+57,92.89,71.34,Electronics and Telecommunication,Tamil Nadu,IIT Madras
+98,96.1,82.43,Chemical Engineering,Uttar Pradesh,IIT Bombay
+65,80.99,86.36,Electrical Engineering,Tamil Nadu,Jadavpur University
+80,78.04,81.68,Chemical Engineering,Gujarat,VJTI Mumbai
+91,73.21,57.02,Electronics and Telecommunication,Gujarat,Shiv Nadar University
+59,83.56,72.14,Artificial Intelligence and Data Science,Gujarat,Manipal Institute of Technology
+81,78.17,78.07,Chemical Engineering,Andhra Pradesh,IIT Kharagpur
+83,78.06,92.44,Electronics and Telecommunication,Delhi,IIT Kharagpur
+58,97.47,72.18,Computer Science and Engineering,Delhi,IIT Bombay
+66,99.35,95.93,Mechanical Engineering,Gujarat,COEP Pune
+60,91.85,72.01,Computer Science and Engineering,Madhya Pradesh,IIIT Hyderabad
+81,90.26,77.43,Electrical Engineering,Uttar Pradesh,IIT Delhi
+59,87.22,89.81,Computer Science and Engineering,Karnataka,Jadavpur University
+71,66.64,79.15,Chemical Engineering,Karnataka,IIT Kharagpur
+66,62.36,98.0,Mechanical Engineering,West Bengal,Delhi Technological University
+53,87.62,83.01,Civil Engineering,Andhra Pradesh,Anna University
+97,89.14,76.13,Civil Engineering,Maharashtra,VJTI Mumbai
+96,61.88,51.18,Chemical Engineering,Rajasthan,NIT Trichy
+74,97.11,70.68,Electronics and Telecommunication,Tamil Nadu,VJTI Mumbai
+70,63.64,64.96,Information Technology,West Bengal,Delhi Technological University
+86,71.43,87.4,Electrical Engineering,Gujarat,IIT Bombay
+87,86.89,60.41,Mechanical Engineering,Rajasthan,Manipal Institute of Technology
+98,66.79,60.26,Electrical Engineering,Maharashtra,Jadavpur University
+50,62.22,59.47,Electrical Engineering,Tamil Nadu,IIT Kharagpur
+74,73.24,56.28,Chemical Engineering,Rajasthan,Manipal Institute of Technology
+85,90.63,65.55,Civil Engineering,Madhya Pradesh,Manipal Institute of Technology
+66,76.54,94.29,Civil Engineering,West Bengal,BITS Pilani
+90,86.11,88.74,Electronics and Telecommunication,Gujarat,IIT Kharagpur
+73,83.18,86.76,Chemical Engineering,Maharashtra,IIT Kharagpur
+51,60.89,89.86,Computer Science and Engineering,Andhra Pradesh,MIT Pune
+89,99.53,63.47,Computer Science and Engineering,Delhi,VNIT Nagpur
+64,61.66,94.36,Computer Science and Engineering,Uttar Pradesh,VJTI Mumbai
+81,98.7,56.86,Chemical Engineering,Rajasthan,Jadavpur University
+88,81.99,66.81,Artificial Intelligence and Data Science,West Bengal,Anna University
+55,98.52,79.33,Civil Engineering,Maharashtra,IIT Bombay
+50,64.59,55.14,Civil Engineering,Tamil Nadu,IIT Madras
+96,79.61,86.5,Information Technology,Tamil Nadu,Jadavpur University
+72,66.78,69.36,Information Technology,Maharashtra,BITS Pilani
+88,62.04,89.21,Civil Engineering,Andhra Pradesh,IIIT Hyderabad
+66,84.69,74.64,Artificial Intelligence and Data Science,Andhra Pradesh,Manipal Institute of Technology
+83,68.31,59.04,Information Technology,Tamil Nadu,MIT Pune
+90,83.5,86.73,Electrical Engineering,West Bengal,Anna University
+78,64.49,62.6,Artificial Intelligence and Data Science,West Bengal,Shiv Nadar University
+58,73.28,74.54,Electronics and Telecommunication,Uttar Pradesh,Shiv Nadar University
+62,91.26,53.78,Information Technology,Rajasthan,IIT Madras
+55,77.48,80.89,Electrical Engineering,Andhra Pradesh,NIT Trichy
+55,85.1,83.29,Civil Engineering,Andhra Pradesh,VJTI Mumbai
+69,85.89,68.93,Electrical Engineering,Delhi,IIT Delhi
+52,93.74,97.71,Mechanical Engineering,Rajasthan,VNIT Nagpur
+66,72.99,93.7,Artificial Intelligence and Data Science,Uttar Pradesh,Manipal Institute of Technology
+98,87.48,85.39,Electronics and Telecommunication,Andhra Pradesh,Manipal Institute of Technology
+61,98.46,85.68,Electrical Engineering,West Bengal,IIT Madras
+97,89.2,62.62,Computer Science and Engineering,Karnataka,IIT Bombay
+96,79.59,82.83,Computer Science and Engineering,Andhra Pradesh,IIT Kharagpur
+94,85.22,59.91,Information Technology,Uttar Pradesh,NIT Surathkal
+50,89.58,57.2,Civil Engineering,Gujarat,IIT Delhi
+66,84.48,99.96,Electrical Engineering,Madhya Pradesh,Manipal Institute of Technology
+52,60.67,81.11,Electrical Engineering,Delhi,NIT Surathkal
+75,67.79,71.55,Electrical Engineering,Gujarat,NIT Surathkal
+64,92.41,64.41,Chemical Engineering,West Bengal,MIT Pune
+85,70.9,80.19,Electronics and Telecommunication,Rajasthan,COEP Pune
+81,89.26,52.48,Information Technology,Uttar Pradesh,VJTI Mumbai
+81,74.88,54.73,Information Technology,Maharashtra,NIT Surathkal
+53,80.87,51.64,Electronics and Telecommunication,Karnataka,Jadavpur University
+67,62.72,74.95,Electronics and Telecommunication,Gujarat,MIT Pune
+98,67.25,80.02,Computer Science and Engineering,Delhi,PES University
+68,98.28,53.12,Civil Engineering,Gujarat,IIT Bombay
+92,95.6,86.05,Mechanical Engineering,Andhra Pradesh,MIT Pune
+84,86.08,61.52,Mechanical Engineering,Maharashtra,BITS Pilani
+89,78.38,84.25,Artificial Intelligence and Data Science,Uttar Pradesh,VJTI Mumbai
+63,87.02,99.09,Chemical Engineering,Andhra Pradesh,SRM University
+82,84.74,84.55,Artificial Intelligence and Data Science,Gujarat,IIT Delhi
+63,82.74,94.15,Electronics and Telecommunication,Uttar Pradesh,IIT Kharagpur
+83,62.37,97.4,Electronics and Telecommunication,Rajasthan,IIT Delhi
+53,85.31,74.33,Information Technology,West Bengal,IIT Delhi
+73,90.75,85.11,Electrical Engineering,Delhi,Jadavpur University
+78,99.75,92.59,Electronics and Telecommunication,Rajasthan,IIT Madras
+68,60.44,67.83,Civil Engineering,Tamil Nadu,IIIT Hyderabad
+55,89.2,63.07,Electrical Engineering,Delhi,VNIT Nagpur
+82,82.87,97.32,Civil Engineering,Gujarat,PES University
+98,77.36,86.31,Electrical Engineering,Madhya Pradesh,Manipal Institute of Technology
+89,65.1,60.98,Civil Engineering,West Bengal,Delhi Technological University
+68,76.36,72.45,Artificial Intelligence and Data Science,Uttar Pradesh,IIT Kanpur
+50,74.17,89.81,Artificial Intelligence and Data Science,Gujarat,NIT Surathkal
+54,72.11,77.35,Civil Engineering,Madhya Pradesh,Manipal Institute of Technology
+76,89.23,82.49,Civil Engineering,West Bengal,Manipal Institute of Technology
+65,88.02,87.68,Information Technology,Karnataka,VNIT Nagpur
+55,83.55,81.09,Mechanical Engineering,Delhi,IIT Bombay
+89,97.54,77.0,Mechanical Engineering,Madhya Pradesh,IIT Kharagpur
+62,73.99,87.47,Civil Engineering,Rajasthan,BITS Pilani
+97,69.75,86.37,Computer Science and Engineering,Gujarat,IIT Kanpur
+84,86.23,81.49,Computer Science and Engineering,Gujarat,Manipal Institute of Technology
+68,67.95,67.99,Chemical Engineering,Maharashtra,PES University
+61,72.6,70.29,Electronics and Telecommunication,Uttar Pradesh,Manipal Institute of Technology
+65,68.98,98.51,Chemical Engineering,Uttar Pradesh,IIT Bombay
+92,62.77,55.62,Information Technology,West Bengal,Jadavpur University
+59,93.09,63.42,Electronics and Telecommunication,Rajasthan,VNIT Nagpur
+74,70.18,74.62,Mechanical Engineering,Karnataka,Delhi Technological University
+69,78.92,91.83,Electronics and Telecommunication,Rajasthan,SRM University
+80,61.73,58.18,Computer Science and Engineering,Gujarat,MIT Pune
+53,87.97,63.84,Computer Science and Engineering,Uttar Pradesh,BITS Pilani
+93,73.22,53.29,Civil Engineering,Delhi,Manipal Institute of Technology
+72,89.78,85.29,Information Technology,Maharashtra,IIT Kanpur
+51,76.49,61.91,Mechanical Engineering,Madhya Pradesh,VJTI Mumbai
+71,67.83,69.43,Information Technology,Andhra Pradesh,PES University
+86,80.52,72.18,Artificial Intelligence and Data Science,Delhi,Delhi Technological University
+57,65.22,94.56,Artificial Intelligence and Data Science,Rajasthan,IIIT Hyderabad
+56,77.62,70.56,Artificial Intelligence and Data Science,Karnataka,PES University
+63,72.69,57.26,Mechanical Engineering,Uttar Pradesh,IIT Kanpur
+52,96.47,76.21,Chemical Engineering,Madhya Pradesh,COEP Pune
+99,62.44,98.14,Computer Science and Engineering,Andhra Pradesh,Jadavpur University
+65,87.75,80.38,Computer Science and Engineering,Madhya Pradesh,VNIT Nagpur
+68,67.31,99.16,Mechanical Engineering,West Bengal,VJTI Mumbai
+67,72.76,92.05,Artificial Intelligence and Data Science,Madhya Pradesh,SRM University
+65,76.62,51.8,Artificial Intelligence and Data Science,Andhra Pradesh,BITS Pilani
+57,96.31,82.91,Mechanical Engineering,Madhya Pradesh,SRM University
+82,69.7,64.34,Civil Engineering,Delhi,VNIT Nagpur
+98,63.65,77.98,Computer Science and Engineering,Madhya Pradesh,NIT Surathkal
+61,72.74,63.96,Electrical Engineering,Gujarat,IIT Delhi
+60,64.19,67.44,Electronics and Telecommunication,Gujarat,IIIT Hyderabad
+54,65.14,96.15,Chemical Engineering,Madhya Pradesh,NIT Surathkal
+76,82.95,60.33,Artificial Intelligence and Data Science,Uttar Pradesh,NIT Trichy
+61,62.44,93.7,Chemical Engineering,Andhra Pradesh,Jadavpur University
+66,61.24,51.52,Electrical Engineering,Uttar Pradesh,Shiv Nadar University
+55,88.57,54.54,Chemical Engineering,Maharashtra,VJTI Mumbai
+82,74.46,92.73,Chemical Engineering,Rajasthan,IIIT Hyderabad
+54,65.01,81.52,Mechanical Engineering,Madhya Pradesh,IIT Kanpur
+77,70.14,87.35,Chemical Engineering,Rajasthan,PES University
+63,85.68,60.47,Mechanical Engineering,Tamil Nadu,Jadavpur University
+54,71.02,76.85,Electronics and Telecommunication,Madhya Pradesh,BITS Pilani
+82,79.78,86.85,Mechanical Engineering,Rajasthan,IIT Delhi
+99,64.87,81.36,Information Technology,Karnataka,PES University
+97,83.52,73.58,Information Technology,West Bengal,VNIT Nagpur
+90,72.64,97.98,Electronics and Telecommunication,Rajasthan,IIT Bombay
+68,85.07,83.8,Chemical Engineering,Maharashtra,IIT Kanpur
+71,92.33,95.38,Civil Engineering,Rajasthan,NIT Surathkal
+54,84.46,86.48,Civil Engineering,Madhya Pradesh,COEP Pune
+51,71.83,86.77,Electronics and Telecommunication,Gujarat,IIT Madras
+79,70.23,54.0,Computer Science and Engineering,Gujarat,VJTI Mumbai
+96,73.09,67.97,Civil Engineering,Uttar Pradesh,SRM University
+88,66.58,92.91,Electronics and Telecommunication,Gujarat,BITS Pilani
+53,67.25,61.63,Mechanical Engineering,West Bengal,NIT Trichy
+82,91.62,55.77,Civil Engineering,Maharashtra,IIT Delhi
+62,75.39,66.3,Civil Engineering,Tamil Nadu,SRM University
+69,77.44,61.02,Mechanical Engineering,Karnataka,IIT Bombay
+56,83.76,96.26,Mechanical Engineering,Rajasthan,VJTI Mumbai
+64,83.58,93.39,Chemical Engineering,Andhra Pradesh,IIT Kharagpur
+72,62.69,74.98,Civil Engineering,Uttar Pradesh,NIT Trichy
+63,93.25,53.07,Civil Engineering,Uttar Pradesh,SRM University
+72,67.09,85.72,Civil Engineering,Rajasthan,SRM University
+68,88.92,81.16,Civil Engineering,Karnataka,NIT Surathkal
+78,90.9,98.52,Computer Science and Engineering,Andhra Pradesh,COEP Pune
+69,88.59,77.94,Civil Engineering,Uttar Pradesh,NIT Trichy
+78,83.15,66.82,Artificial Intelligence and Data Science,Andhra Pradesh,PES University
+73,60.58,75.95,Computer Science and Engineering,Karnataka,Anna University
+67,74.41,98.95,Civil Engineering,West Bengal,SRM University
+59,84.19,84.81,Computer Science and Engineering,Delhi,VNIT Nagpur
+90,75.49,83.59,Electronics and Telecommunication,Gujarat,Shiv Nadar University
+57,94.53,62.03,Electrical Engineering,West Bengal,VNIT Nagpur
+75,72.35,87.17,Computer Science and Engineering,Madhya Pradesh,Delhi Technological University
+78,71.74,87.51,Chemical Engineering,Maharashtra,VJTI Mumbai
+59,70.64,65.86,Civil Engineering,Gujarat,IIT Delhi
+66,73.31,74.18,Mechanical Engineering,Tamil Nadu,IIIT Hyderabad
+51,82.29,64.73,Chemical Engineering,Madhya Pradesh,Jadavpur University
+55,88.27,62.93,Computer Science and Engineering,Uttar Pradesh,IIT Kanpur
+54,86.5,51.29,Information Technology,Delhi,Shiv Nadar University
+77,92.3,64.26,Artificial Intelligence and Data Science,Karnataka,IIT Kharagpur
+90,95.43,77.69,Computer Science and Engineering,Delhi,BITS Pilani
+54,92.64,50.08,Electronics and Telecommunication,Rajasthan,IIT Delhi
+67,60.76,64.16,Electronics and Telecommunication,Delhi,Manipal Institute of Technology
+75,89.43,94.06,Mechanical Engineering,Karnataka,IIT Bombay
+69,68.33,79.68,Electronics and Telecommunication,Andhra Pradesh,VNIT Nagpur
+90,65.32,80.39,Electrical Engineering,Rajasthan,IIT Madras
+98,85.53,70.16,Mechanical Engineering,Rajasthan,IIT Bombay
+76,72.79,83.82,Information Technology,Gujarat,VNIT Nagpur
+98,62.28,59.49,Chemical Engineering,Karnataka,IIT Kharagpur
+61,65.5,90.93,Computer Science and Engineering,Karnataka,IIT Delhi
+56,60.04,55.83,Computer Science and Engineering,Tamil Nadu,Jadavpur University
+52,96.12,82.79,Electrical Engineering,Delhi,Manipal Institute of Technology
+59,60.98,67.05,Civil Engineering,Maharashtra,IIT Madras
+83,68.38,87.37,Electronics and Telecommunication,Madhya Pradesh,Delhi Technological University
+74,76.65,77.48,Electronics and Telecommunication,Karnataka,Anna University
+84,74.26,72.61,Electronics and Telecommunication,West Bengal,Jadavpur University
+65,96.46,58.47,Chemical Engineering,Gujarat,IIT Madras
+51,61.61,81.83,Information Technology,Madhya Pradesh,IIT Bombay
+73,80.48,98.73,Information Technology,West Bengal,IIT Bombay
+59,87.21,91.27,Information Technology,Karnataka,SRM University
+87,97.26,53.0,Computer Science and Engineering,Delhi,PES University
+71,84.81,68.81,Computer Science and Engineering,Delhi,SRM University
+75,92.14,96.27,Electrical Engineering,Maharashtra,NIT Trichy
+92,63.35,75.15,Civil Engineering,Uttar Pradesh,IIT Delhi
+88,75.43,83.1,Artificial Intelligence and Data Science,Rajasthan,IIT Madras
+76,74.95,95.62,Chemical Engineering,Delhi,Anna University
+78,95.44,93.68,Electronics and Telecommunication,Gujarat,Manipal Institute of Technology
+96,66.05,75.09,Mechanical Engineering,West Bengal,Delhi Technological University
+87,66.07,71.88,Electrical Engineering,Madhya Pradesh,NIT Surathkal
+69,73.14,66.98,Artificial Intelligence and Data Science,Madhya Pradesh,IIT Delhi
+76,62.18,85.94,Civil Engineering,Tamil Nadu,Jadavpur University
+90,67.3,64.35,Civil Engineering,Delhi,Jadavpur University
+69,98.6,62.49,Information Technology,Tamil Nadu,Anna University
+93,77.12,67.81,Electrical Engineering,Uttar Pradesh,Delhi Technological University
+68,85.27,58.86,Electrical Engineering,Gujarat,PES University
+69,89.04,84.75,Chemical Engineering,Uttar Pradesh,VJTI Mumbai
+84,74.67,80.81,Chemical Engineering,Uttar Pradesh,Delhi Technological University
+96,65.89,74.14,Computer Science and Engineering,Rajasthan,IIT Madras
+51,68.26,69.51,Civil Engineering,Tamil Nadu,IIIT Hyderabad
+79,72.53,95.44,Civil Engineering,Delhi,COEP Pune
+83,85.44,51.46,Civil Engineering,Rajasthan,SRM University
+71,75.93,88.45,Artificial Intelligence and Data Science,Uttar Pradesh,Jadavpur University
+52,60.27,95.09,Computer Science and Engineering,Uttar Pradesh,Delhi Technological University
+55,80.93,72.31,Civil Engineering,Tamil Nadu,Shiv Nadar University
+64,96.85,77.53,Information Technology,Rajasthan,IIT Madras
+76,92.47,97.21,Mechanical Engineering,Gujarat,IIT Kanpur
+59,93.0,60.61,Chemical Engineering,Rajasthan,Delhi Technological University
+58,91.79,76.0,Electrical Engineering,Gujarat,NIT Trichy
+82,72.95,73.73,Electrical Engineering,Andhra Pradesh,IIT Bombay
+81,90.6,62.92,Chemical Engineering,Madhya Pradesh,VJTI Mumbai
+97,65.73,90.92,Electronics and Telecommunication,Madhya Pradesh,Shiv Nadar University
+55,86.3,94.97,Chemical Engineering,Gujarat,Shiv Nadar University
+90,85.66,89.09,Mechanical Engineering,West Bengal,IIT Delhi
+85,61.02,59.77,Information Technology,Rajasthan,NIT Trichy
+51,91.51,54.34,Information Technology,Maharashtra,Jadavpur University
+78,96.12,80.27,Chemical Engineering,West Bengal,IIT Kharagpur
+53,70.69,52.85,Computer Science and Engineering,Delhi,MIT Pune
+50,92.49,83.63,Civil Engineering,Karnataka,COEP Pune
+68,63.3,76.52,Mechanical Engineering,Karnataka,VNIT Nagpur
+75,83.99,83.13,Mechanical Engineering,Rajasthan,IIT Kharagpur
+74,79.42,79.5,Civil Engineering,Gujarat,Anna University
+59,81.83,71.13,Civil Engineering,Karnataka,MIT Pune
+64,97.04,60.04,Electrical Engineering,Delhi,COEP Pune
+71,94.84,65.28,Mechanical Engineering,Delhi,IIT Delhi
+97,91.4,76.22,Chemical Engineering,Gujarat,Delhi Technological University
+70,70.95,82.59,Computer Science and Engineering,Delhi,Shiv Nadar University
+71,96.46,88.97,Electronics and Telecommunication,Rajasthan,VJTI Mumbai
+85,63.9,88.35,Information Technology,Maharashtra,Delhi Technological University
+83,94.12,98.62,Civil Engineering,Rajasthan,NIT Trichy
+79,73.12,64.29,Mechanical Engineering,Gujarat,COEP Pune
+74,62.15,53.55,Artificial Intelligence and Data Science,Uttar Pradesh,PES University
+94,86.77,67.28,Electrical Engineering,Rajasthan,COEP Pune
+77,69.25,87.16,Chemical Engineering,Madhya Pradesh,IIT Kharagpur
+50,69.74,71.9,Electronics and Telecommunication,Tamil Nadu,SRM University
+98,72.24,90.88,Chemical Engineering,Andhra Pradesh,Delhi Technological University
+94,62.55,77.46,Chemical Engineering,Tamil Nadu,MIT Pune
+53,67.08,96.48,Civil Engineering,Maharashtra,Anna University
+56,60.21,97.38,Information Technology,Tamil Nadu,IIT Madras
+98,77.81,53.46,Civil Engineering,Gujarat,VJTI Mumbai
+58,63.37,72.82,Information Technology,Maharashtra,Shiv Nadar University
+85,87.3,80.48,Civil Engineering,Karnataka,MIT Pune
+68,69.42,62.79,Information Technology,Uttar Pradesh,MIT Pune
+50,97.73,70.35,Chemical Engineering,Tamil Nadu,IIT Kharagpur
+59,94.84,83.88,Information Technology,Delhi,IIT Madras
+85,71.57,61.33,Electrical Engineering,Tamil Nadu,BITS Pilani
+58,91.32,80.09,Electronics and Telecommunication,West Bengal,SRM University
+94,92.12,84.87,Chemical Engineering,West Bengal,IIT Delhi
+95,99.45,54.52,Electronics and Telecommunication,Maharashtra,IIT Kanpur
+91,83.91,74.87,Chemical Engineering,Maharashtra,MIT Pune
+81,63.28,63.15,Civil Engineering,Maharashtra,COEP Pune
+81,85.87,86.21,Electronics and Telecommunication,West Bengal,IIT Madras
+55,84.99,59.48,Chemical Engineering,Andhra Pradesh,Manipal Institute of Technology
+97,85.53,94.6,Artificial Intelligence and Data Science,Andhra Pradesh,Manipal Institute of Technology
+87,72.28,71.54,Civil Engineering,Andhra Pradesh,SRM University
+66,94.38,59.9,Mechanical Engineering,West Bengal,NIT Surathkal
+59,98.37,71.9,Artificial Intelligence and Data Science,Karnataka,SRM University
+99,68.71,70.43,Computer Science and Engineering,Delhi,VJTI Mumbai
+76,63.53,71.44,Computer Science and Engineering,Maharashtra,IIT Delhi
+99,67.78,79.27,Electrical Engineering,Tamil Nadu,VJTI Mumbai
+84,92.81,76.05,Computer Science and Engineering,Gujarat,NIT Surathkal
+70,87.06,57.49,Mechanical Engineering,West Bengal,IIT Kanpur
+74,85.44,53.28,Artificial Intelligence and Data Science,Uttar Pradesh,MIT Pune
+77,76.07,86.46,Chemical Engineering,Karnataka,IIT Kharagpur
+96,83.11,77.98,Computer Science and Engineering,Maharashtra,VJTI Mumbai
+64,72.31,67.95,Electrical Engineering,Rajasthan,COEP Pune
+53,79.08,90.41,Electronics and Telecommunication,Rajasthan,Manipal Institute of Technology
+78,91.71,69.4,Civil Engineering,Karnataka,COEP Pune
+58,99.24,89.79,Chemical Engineering,West Bengal,IIT Bombay
+76,97.29,65.28,Electrical Engineering,Gujarat,IIIT Hyderabad
+75,97.35,53.64,Electrical Engineering,Uttar Pradesh,IIT Bombay
+68,76.08,96.62,Artificial Intelligence and Data Science,West Bengal,Manipal Institute of Technology
+77,78.75,69.72,Civil Engineering,Madhya Pradesh,MIT Pune
+66,88.22,89.63,Mechanical Engineering,Madhya Pradesh,Anna University
+92,96.88,63.95,Mechanical Engineering,West Bengal,BITS Pilani
+90,65.68,82.31,Computer Science and Engineering,Maharashtra,IIIT Hyderabad
+91,72.17,93.66,Electronics and Telecommunication,Madhya Pradesh,VJTI Mumbai
+99,65.57,52.08,Civil Engineering,West Bengal,IIIT Hyderabad
+69,84.47,91.52,Civil Engineering,Madhya Pradesh,Jadavpur University
+94,72.25,78.56,Computer Science and Engineering,Karnataka,SRM University
+89,73.04,80.37,Electrical Engineering,Tamil Nadu,IIT Kharagpur
+88,62.84,76.15,Mechanical Engineering,Maharashtra,BITS Pilani
+98,73.99,93.72,Computer Science and Engineering,Maharashtra,IIIT Hyderabad
+72,94.49,52.17,Civil Engineering,Madhya Pradesh,COEP Pune
+96,69.32,63.05,Civil Engineering,Gujarat,IIIT Hyderabad
+81,87.8,93.78,Electronics and Telecommunication,Tamil Nadu,NIT Surathkal
+96,85.18,87.61,Information Technology,Delhi,IIT Delhi
+82,94.53,50.88,Chemical Engineering,Maharashtra,VJTI Mumbai
+95,65.29,75.85,Electronics and Telecommunication,Madhya Pradesh,Shiv Nadar University
+54,99.09,76.47,Chemical Engineering,Gujarat,Delhi Technological University
+92,83.3,70.04,Artificial Intelligence and Data Science,Tamil Nadu,Manipal Institute of Technology
+97,99.81,64.87,Computer Science and Engineering,Rajasthan,SRM University
+83,96.45,84.08,Electronics and Telecommunication,Delhi,IIIT Hyderabad
+89,68.86,60.39,Electronics and Telecommunication,Gujarat,COEP Pune
+60,62.25,89.94,Chemical Engineering,West Bengal,BITS Pilani
+99,70.22,90.14,Chemical Engineering,Delhi,Shiv Nadar University
+52,81.1,70.76,Computer Science and Engineering,Maharashtra,IIIT Hyderabad
+82,66.86,64.17,Computer Science and Engineering,Karnataka,IIT Madras
+60,66.7,64.19,Chemical Engineering,Uttar Pradesh,NIT Trichy
+65,78.5,74.11,Information Technology,Delhi,NIT Surathkal
+67,61.33,85.97,Artificial Intelligence and Data Science,Delhi,NIT Surathkal
+79,64.87,67.94,Civil Engineering,Gujarat,VJTI Mumbai
+97,76.63,80.5,Information Technology,Delhi,NIT Trichy
+59,62.52,69.12,Artificial Intelligence and Data Science,Rajasthan,PES University
+67,75.87,65.22,Computer Science and Engineering,Karnataka,BITS Pilani
+87,78.96,51.24,Civil Engineering,Maharashtra,VJTI Mumbai
+68,78.05,50.2,Artificial Intelligence and Data Science,Madhya Pradesh,SRM University
+85,94.76,61.36,Electronics and Telecommunication,Tamil Nadu,Delhi Technological University
+62,81.2,70.32,Electronics and Telecommunication,Rajasthan,MIT Pune
+95,78.71,92.55,Chemical Engineering,Tamil Nadu,IIT Kanpur
+52,76.42,89.92,Computer Science and Engineering,Rajasthan,VNIT Nagpur
+59,92.7,63.36,Civil Engineering,Rajasthan,Jadavpur University
+87,95.79,62.22,Chemical Engineering,Maharashtra,MIT Pune
+50,94.12,61.36,Electronics and Telecommunication,Karnataka,PES University
+76,86.94,66.96,Electronics and Telecommunication,Delhi,Manipal Institute of Technology
+95,65.49,74.9,Artificial Intelligence and Data Science,Delhi,IIT Bombay
+57,71.07,71.93,Mechanical Engineering,Uttar Pradesh,NIT Surathkal
+95,61.84,60.91,Electrical Engineering,Madhya Pradesh,VJTI Mumbai
+91,97.22,56.52,Electronics and Telecommunication,Uttar Pradesh,Anna University
+66,86.43,50.63,Artificial Intelligence and Data Science,Andhra Pradesh,IIIT Hyderabad
+58,89.85,57.7,Electrical Engineering,West Bengal,COEP Pune
+55,72.46,85.26,Artificial Intelligence and Data Science,Rajasthan,IIT Bombay
+92,93.82,62.18,Mechanical Engineering,Maharashtra,NIT Surathkal
+74,70.38,73.43,Chemical Engineering,Gujarat,Shiv Nadar University
+88,60.07,79.56,Electronics and Telecommunication,Gujarat,Jadavpur University
+98,75.05,94.33,Artificial Intelligence and Data Science,West Bengal,NIT Trichy
+77,82.82,94.43,Mechanical Engineering,Maharashtra,COEP Pune
+82,79.14,87.28,Mechanical Engineering,Uttar Pradesh,NIT Trichy
+86,94.47,51.76,Electrical Engineering,Uttar Pradesh,Delhi Technological University
+58,64.22,78.75,Electrical Engineering,Maharashtra,NIT Surathkal
+67,82.15,89.32,Information Technology,Gujarat,Anna University
+70,80.51,50.86,Information Technology,Gujarat,NIT Surathkal
+51,71.25,77.48,Information Technology,Tamil Nadu,IIT Bombay
+92,92.88,92.88,Information Technology,Karnataka,Jadavpur University
+87,90.11,73.7,Mechanical Engineering,Rajasthan,IIT Delhi
+89,89.31,50.21,Civil Engineering,Karnataka,NIT Trichy
+85,95.04,50.55,Information Technology,West Bengal,BITS Pilani
+99,88.9,70.83,Mechanical Engineering,Maharashtra,VNIT Nagpur
+92,69.27,57.75,Information Technology,Gujarat,COEP Pune
+86,88.22,83.22,Electronics and Telecommunication,Delhi,Anna University
+64,72.31,85.43,Mechanical Engineering,Tamil Nadu,Manipal Institute of Technology
+77,69.68,58.89,Artificial Intelligence and Data Science,Andhra Pradesh,PES University
+67,62.92,94.42,Artificial Intelligence and Data Science,Uttar Pradesh,COEP Pune
+83,89.75,72.09,Mechanical Engineering,Andhra Pradesh,IIT Kharagpur
+71,88.43,57.14,Electrical Engineering,Karnataka,NIT Trichy
+60,69.38,88.2,Chemical Engineering,West Bengal,PES University
+62,89.97,89.49,Chemical Engineering,Karnataka,SRM University
+53,96.7,81.96,Information Technology,Karnataka,BITS Pilani
+71,64.32,92.66,Information Technology,Maharashtra,SRM University
+56,69.3,86.86,Mechanical Engineering,Madhya Pradesh,Delhi Technological University
+92,90.0,94.1,Computer Science and Engineering,Maharashtra,IIIT Hyderabad
+73,70.98,71.69,Artificial Intelligence and Data Science,West Bengal,VNIT Nagpur
+53,84.98,87.37,Electrical Engineering,Uttar Pradesh,IIT Kanpur
+77,63.25,99.98,Artificial Intelligence and Data Science,West Bengal,Delhi Technological University
+64,78.08,86.24,Electrical Engineering,West Bengal,MIT Pune
+50,89.56,55.71,Information Technology,Tamil Nadu,NIT Surathkal
+52,87.45,75.91,Artificial Intelligence and Data Science,Gujarat,IIIT Hyderabad
+63,92.59,79.36,Electrical Engineering,Tamil Nadu,NIT Trichy
+87,95.09,58.71,Computer Science and Engineering,Tamil Nadu,IIT Delhi
+99,90.92,98.13,Mechanical Engineering,Madhya Pradesh,Jadavpur University
+50,86.86,58.78,Artificial Intelligence and Data Science,Madhya Pradesh,NIT Trichy
+87,61.27,58.88,Electronics and Telecommunication,Maharashtra,MIT Pune
+87,81.39,95.75,Information Technology,Karnataka,VJTI Mumbai
+70,61.51,73.26,Computer Science and Engineering,Madhya Pradesh,NIT Surathkal
+97,92.31,53.16,Civil Engineering,Rajasthan,VNIT Nagpur
+78,72.83,79.9,Chemical Engineering,Maharashtra,Manipal Institute of Technology
+54,82.49,80.09,Chemical Engineering,Delhi,VNIT Nagpur
+98,71.18,53.22,Information Technology,Karnataka,MIT Pune
+59,91.29,98.62,Information Technology,Uttar Pradesh,IIIT Hyderabad
+77,95.45,77.2,Mechanical Engineering,Gujarat,Jadavpur University
+70,75.94,77.98,Artificial Intelligence and Data Science,Tamil Nadu,NIT Trichy
+99,94.51,76.0,Chemical Engineering,Andhra Pradesh,NIT Trichy
+56,70.68,80.53,Information Technology,West Bengal,IIT Madras
+52,81.38,63.21,Computer Science and Engineering,West Bengal,IIT Kharagpur
+94,94.34,64.36,Electronics and Telecommunication,Delhi,IIT Delhi
+96,73.03,75.56,Electronics and Telecommunication,Tamil Nadu,BITS Pilani
+69,98.15,90.33,Mechanical Engineering,West Bengal,Anna University
+68,64.87,52.49,Electronics and Telecommunication,Delhi,COEP Pune
+84,60.73,80.16,Information Technology,Tamil Nadu,Anna University
+53,96.16,90.33,Chemical Engineering,Andhra Pradesh,Anna University
+54,62.75,57.84,Electronics and Telecommunication,Maharashtra,Manipal Institute of Technology
+50,99.67,50.75,Electronics and Telecommunication,Rajasthan,IIT Madras
+53,98.05,65.63,Civil Engineering,Uttar Pradesh,NIT Trichy
+61,65.48,79.4,Electronics and Telecommunication,Delhi,Shiv Nadar University
+76,81.5,56.91,Mechanical Engineering,Delhi,IIT Kanpur
+91,67.39,71.3,Chemical Engineering,Delhi,COEP Pune
+72,77.12,77.61,Computer Science and Engineering,Gujarat,Anna University
+74,62.46,79.94,Artificial Intelligence and Data Science,Andhra Pradesh,IIT Bombay
+70,68.95,63.72,Civil Engineering,Uttar Pradesh,IIT Madras
+73,74.53,70.0,Computer Science and Engineering,Maharashtra,BITS Pilani
+74,77.54,88.91,Electrical Engineering,Madhya Pradesh,COEP Pune
+94,99.09,97.05,Civil Engineering,Gujarat,BITS Pilani
+95,92.31,93.09,Chemical Engineering,Karnataka,MIT Pune
+81,89.49,78.21,Artificial Intelligence and Data Science,Tamil Nadu,IIT Madras
+81,81.48,70.51,Electrical Engineering,Uttar Pradesh,COEP Pune
+54,93.59,66.64,Artificial Intelligence and Data Science,Tamil Nadu,MIT Pune
+85,73.57,56.25,Civil Engineering,Andhra Pradesh,BITS Pilani
+95,88.35,55.33,Mechanical Engineering,West Bengal,IIT Delhi
+91,99.74,84.41,Electrical Engineering,Rajasthan,IIT Madras
+98,72.58,62.99,Information Technology,Rajasthan,PES University
+91,86.95,62.73,Civil Engineering,Gujarat,PES University
+88,93.76,99.9,Electrical Engineering,Delhi,BITS Pilani
+65,96.62,59.39,Electronics and Telecommunication,Delhi,COEP Pune
+82,88.71,57.4,Electrical Engineering,Karnataka,IIT Delhi
+98,71.34,54.93,Chemical Engineering,Tamil Nadu,COEP Pune
+70,73.05,78.98,Electronics and Telecommunication,Madhya Pradesh,MIT Pune
+58,60.83,81.39,Computer Science and Engineering,Gujarat,VJTI Mumbai
+55,90.43,68.26,Civil Engineering,Delhi,Shiv Nadar University
+94,61.71,76.77,Electrical Engineering,Gujarat,IIT Bombay
+84,94.58,89.41,Artificial Intelligence and Data Science,Maharashtra,MIT Pune
+88,64.75,90.9,Electronics and Telecommunication,Maharashtra,Delhi Technological University
+71,66.87,97.89,Electronics and Telecommunication,Delhi,Delhi Technological University
+90,79.06,91.21,Information Technology,Andhra Pradesh,Manipal Institute of Technology
+54,89.51,78.24,Electrical Engineering,Uttar Pradesh,IIT Delhi
+91,65.56,58.98,Computer Science and Engineering,Uttar Pradesh,NIT Trichy
+72,77.6,54.99,Mechanical Engineering,West Bengal,NIT Surathkal
+66,79.31,52.73,Information Technology,Uttar Pradesh,COEP Pune
+61,68.49,83.32,Computer Science and Engineering,Gujarat,Manipal Institute of Technology
+72,64.62,90.37,Artificial Intelligence and Data Science,Gujarat,Jadavpur University
+65,93.45,75.43,Artificial Intelligence and Data Science,Madhya Pradesh,BITS Pilani
+52,80.09,52.74,Electrical Engineering,Tamil Nadu,MIT Pune
+79,60.58,76.77,Artificial Intelligence and Data Science,West Bengal,IIT Delhi
+71,92.11,96.78,Computer Science and Engineering,Andhra Pradesh,Shiv Nadar University
+58,99.22,79.87,Computer Science and Engineering,Madhya Pradesh,NIT Trichy
+78,84.23,90.46,Electronics and Telecommunication,Tamil Nadu,IIT Kharagpur
+96,80.14,90.0,Computer Science and Engineering,Madhya Pradesh,NIT Trichy
+86,95.13,96.6,Artificial Intelligence and Data Science,Gujarat,Manipal Institute of Technology
+72,98.09,88.5,Information Technology,Uttar Pradesh,IIT Kharagpur
+62,90.17,87.38,Information Technology,Karnataka,Delhi Technological University
+81,77.81,61.7,Mechanical Engineering,Andhra Pradesh,IIIT Hyderabad
+95,83.68,53.0,Chemical Engineering,Andhra Pradesh,VNIT Nagpur
+96,88.03,75.87,Chemical Engineering,Madhya Pradesh,IIT Delhi
+97,67.77,56.22,Chemical Engineering,Andhra Pradesh,NIT Trichy
+72,77.88,98.1,Chemical Engineering,Tamil Nadu,VJTI Mumbai
+94,93.18,64.49,Artificial Intelligence and Data Science,Gujarat,VJTI Mumbai
+66,86.18,92.64,Civil Engineering,Karnataka,Anna University
+89,76.44,69.38,Artificial Intelligence and Data Science,Rajasthan,MIT Pune
+70,86.53,66.16,Information Technology,Karnataka,IIT Kanpur
+51,64.73,96.75,Chemical Engineering,West Bengal,NIT Surathkal
+86,76.06,68.16,Chemical Engineering,Rajasthan,IIT Madras
+55,91.72,69.51,Electronics and Telecommunication,Andhra Pradesh,VJTI Mumbai
+93,68.82,55.3,Civil Engineering,Gujarat,Manipal Institute of Technology
+67,67.44,83.52,Information Technology,Karnataka,MIT Pune
+79,98.02,64.44,Electrical Engineering,Uttar Pradesh,IIT Madras
+71,68.39,79.27,Computer Science and Engineering,Rajasthan,VNIT Nagpur
+82,70.43,79.56,Civil Engineering,Maharashtra,VNIT Nagpur
+79,98.77,85.95,Artificial Intelligence and Data Science,West Bengal,Delhi Technological University
+66,89.38,87.25,Information Technology,Uttar Pradesh,VJTI Mumbai
+92,87.98,75.72,Electrical Engineering,Madhya Pradesh,IIT Kharagpur
+81,94.11,66.55,Civil Engineering,West Bengal,MIT Pune
+91,64.63,91.86,Information Technology,Rajasthan,PES University
+63,88.23,65.49,Computer Science and Engineering,Delhi,IIT Madras
+59,80.14,75.37,Information Technology,Andhra Pradesh,BITS Pilani
+96,93.16,70.06,Artificial Intelligence and Data Science,Delhi,COEP Pune
+85,80.32,92.75,Artificial Intelligence and Data Science,West Bengal,IIIT Hyderabad
+83,84.8,71.59,Electrical Engineering,Gujarat,Manipal Institute of Technology
+58,79.1,69.3,Chemical Engineering,Maharashtra,VJTI Mumbai
+91,79.12,84.48,Chemical Engineering,Karnataka,Shiv Nadar University
+77,90.71,80.12,Electronics and Telecommunication,Andhra Pradesh,Shiv Nadar University
+60,85.14,55.36,Civil Engineering,Andhra Pradesh,VNIT Nagpur
+63,85.32,75.4,Computer Science and Engineering,Karnataka,Delhi Technological University
+88,78.01,86.77,Electronics and Telecommunication,West Bengal,IIT Delhi
+96,81.24,99.59,Mechanical Engineering,Rajasthan,IIT Bombay
+68,89.82,81.45,Civil Engineering,Madhya Pradesh,Jadavpur University
+64,93.03,68.51,Electrical Engineering,Tamil Nadu,VNIT Nagpur
+77,87.86,61.31,Mechanical Engineering,Madhya Pradesh,VJTI Mumbai
+73,96.95,93.63,Electrical Engineering,Tamil Nadu,IIT Bombay
+57,92.8,90.72,Artificial Intelligence and Data Science,West Bengal,COEP Pune
+92,82.47,61.69,Information Technology,West Bengal,IIT Kanpur
+58,86.85,60.03,Electrical Engineering,Delhi,IIIT Hyderabad
+96,97.04,85.75,Chemical Engineering,Gujarat,SRM University
+82,84.76,65.74,Information Technology,Delhi,PES University
+82,92.98,65.32,Mechanical Engineering,Rajasthan,NIT Trichy
+68,87.55,57.61,Electrical Engineering,Andhra Pradesh,SRM University
+52,82.07,63.2,Mechanical Engineering,Tamil Nadu,Shiv Nadar University
+59,69.67,71.37,Information Technology,Delhi,BITS Pilani
+89,77.04,86.63,Information Technology,Gujarat,BITS Pilani
+96,98.7,66.81,Artificial Intelligence and Data Science,Maharashtra,NIT Trichy
+91,86.3,66.43,Information Technology,Delhi,VJTI Mumbai
+50,82.57,64.24,Artificial Intelligence and Data Science,Andhra Pradesh,NIT Trichy
+78,97.31,73.91,Mechanical Engineering,Gujarat,NIT Trichy
+99,83.45,59.03,Artificial Intelligence and Data Science,Tamil Nadu,BITS Pilani
+83,81.04,74.28,Artificial Intelligence and Data Science,Madhya Pradesh,MIT Pune
+62,90.36,85.2,Computer Science and Engineering,West Bengal,MIT Pune
+50,88.5,51.49,Civil Engineering,Maharashtra,BITS Pilani
+83,67.72,50.49,Chemical Engineering,Delhi,IIT Kanpur
+78,78.85,53.76,Civil Engineering,Madhya Pradesh,VJTI Mumbai
+97,78.9,76.78,Artificial Intelligence and Data Science,Karnataka,IIT Kharagpur
+96,75.13,92.71,Information Technology,Madhya Pradesh,Jadavpur University
+62,80.69,50.24,Mechanical Engineering,Maharashtra,Shiv Nadar University
+97,76.52,96.82,Electrical Engineering,Karnataka,VJTI Mumbai
+98,67.97,55.31,Electrical Engineering,Karnataka,VNIT Nagpur
+78,76.49,92.09,Chemical Engineering,Tamil Nadu,IIIT Hyderabad
+88,62.89,74.14,Mechanical Engineering,Tamil Nadu,VNIT Nagpur
+73,83.03,82.96,Civil Engineering,Delhi,IIT Kharagpur
+75,94.14,75.53,Computer Science and Engineering,West Bengal,IIIT Hyderabad
+66,89.0,73.85,Civil Engineering,Karnataka,IIT Kharagpur
+56,74.41,91.74,Computer Science and Engineering,Tamil Nadu,IIT Delhi
+62,63.48,87.79,Chemical Engineering,Delhi,VNIT Nagpur
+54,68.08,74.17,Electrical Engineering,Tamil Nadu,IIIT Hyderabad
+75,81.81,55.58,Chemical Engineering,Rajasthan,NIT Trichy
+98,68.28,55.77,Information Technology,Maharashtra,IIT Kharagpur
+52,81.75,90.07,Mechanical Engineering,Gujarat,IIT Kharagpur
+56,69.26,76.46,Computer Science and Engineering,Gujarat,Jadavpur University
+98,93.95,74.07,Mechanical Engineering,Maharashtra,Jadavpur University
+88,75.89,84.02,Electrical Engineering,Tamil Nadu,NIT Trichy
+50,69.82,92.93,Mechanical Engineering,Karnataka,MIT Pune
+98,92.48,81.44,Electronics and Telecommunication,Andhra Pradesh,MIT Pune
+66,73.71,88.13,Computer Science and Engineering,Rajasthan,Manipal Institute of Technology
+92,64.46,88.26,Computer Science and Engineering,Karnataka,VJTI Mumbai
+74,82.81,67.81,Information Technology,Andhra Pradesh,PES University
+52,83.26,63.7,Electronics and Telecommunication,Rajasthan,IIT Kharagpur
+64,88.58,90.05,Electronics and Telecommunication,Uttar Pradesh,IIIT Hyderabad
+78,69.61,68.86,Information Technology,Tamil Nadu,IIT Kanpur
+92,77.75,95.16,Information Technology,Rajasthan,Anna University
+81,71.29,53.48,Artificial Intelligence and Data Science,Delhi,IIIT Hyderabad
+75,63.24,52.91,Mechanical Engineering,Maharashtra,VNIT Nagpur
+65,95.06,96.34,Electronics and Telecommunication,Delhi,VNIT Nagpur
+74,89.15,82.42,Electrical Engineering,Maharashtra,PES University
+77,72.06,68.98,Civil Engineering,Tamil Nadu,IIT Madras
+58,83.97,87.75,Civil Engineering,Karnataka,BITS Pilani
+50,68.05,83.61,Civil Engineering,Delhi,VJTI Mumbai
+78,95.6,76.55,Information Technology,Andhra Pradesh,IIT Bombay
+71,64.6,54.94,Civil Engineering,Maharashtra,BITS Pilani
+65,60.15,90.6,Chemical Engineering,Gujarat,IIT Delhi
+90,80.08,93.29,Artificial Intelligence and Data Science,Gujarat,PES University
+93,83.32,58.61,Chemical Engineering,West Bengal,Manipal Institute of Technology
+90,83.15,92.52,Information Technology,Rajasthan,SRM University
+56,62.18,93.88,Electronics and Telecommunication,Uttar Pradesh,Shiv Nadar University
+63,72.56,77.47,Chemical Engineering,Tamil Nadu,Jadavpur University
+78,79.96,82.8,Electronics and Telecommunication,West Bengal,IIT Bombay
+68,68.66,69.11,Computer Science and Engineering,West Bengal,Shiv Nadar University
+68,94.9,64.09,Information Technology,Rajasthan,MIT Pune
+51,63.48,86.09,Mechanical Engineering,West Bengal,MIT Pune
+90,79.49,93.09,Information Technology,Uttar Pradesh,MIT Pune
+94,87.65,82.7,Chemical Engineering,Karnataka,Shiv Nadar University
+64,70.47,75.57,Electrical Engineering,West Bengal,IIT Kharagpur
+52,84.96,57.94,Artificial Intelligence and Data Science,Karnataka,NIT Surathkal
+60,93.17,52.67,Civil Engineering,West Bengal,IIT Kharagpur
+95,67.61,72.28,Artificial Intelligence and Data Science,Delhi,VNIT Nagpur
+79,96.68,52.47,Civil Engineering,Madhya Pradesh,IIT Delhi
+89,82.14,78.46,Artificial Intelligence and Data Science,Uttar Pradesh,IIIT Hyderabad
+67,71.97,69.13,Information Technology,Maharashtra,NIT Surathkal
+97,77.23,87.85,Information Technology,West Bengal,MIT Pune
+51,72.48,65.28,Artificial Intelligence and Data Science,Gujarat,VJTI Mumbai
+81,89.0,79.64,Computer Science and Engineering,West Bengal,COEP Pune
+57,91.84,76.88,Electronics and Telecommunication,Uttar Pradesh,Anna University
+71,93.31,50.24,Electronics and Telecommunication,Rajasthan,COEP Pune
+55,99.42,53.62,Electrical Engineering,Rajasthan,IIT Madras
+61,91.64,64.52,Electronics and Telecommunication,Delhi,IIT Madras
+96,84.05,94.1,Electronics and Telecommunication,Rajasthan,IIT Bombay
+89,73.57,57.35,Artificial Intelligence and Data Science,Uttar Pradesh,NIT Trichy
+85,81.78,85.54,Civil Engineering,West Bengal,BITS Pilani
+64,61.64,98.66,Electrical Engineering,Uttar Pradesh,Manipal Institute of Technology
+77,89.79,89.52,Artificial Intelligence and Data Science,Delhi,IIT Bombay
+98,77.83,62.14,Information Technology,Delhi,VJTI Mumbai
+94,60.8,95.41,Electrical Engineering,Delhi,Jadavpur University
+67,62.5,54.65,Chemical Engineering,Delhi,NIT Surathkal
+51,75.49,73.4,Computer Science and Engineering,Delhi,MIT Pune
+62,83.33,94.37,Computer Science and Engineering,Karnataka,VJTI Mumbai
+94,78.56,82.06,Information Technology,Delhi,NIT Surathkal
+64,84.76,70.68,Chemical Engineering,Gujarat,VJTI Mumbai
+69,79.21,64.64,Electronics and Telecommunication,Gujarat,Delhi Technological University
+78,86.46,68.75,Civil Engineering,Delhi,IIT Kharagpur
+91,68.76,75.44,Electrical Engineering,West Bengal,PES University
+78,64.51,65.95,Artificial Intelligence and Data Science,Uttar Pradesh,MIT Pune
+52,83.85,98.44,Electronics and Telecommunication,West Bengal,BITS Pilani
+68,79.38,96.64,Computer Science and Engineering,Tamil Nadu,NIT Surathkal
+52,61.07,93.52,Information Technology,Uttar Pradesh,IIT Bombay
+63,75.22,71.09,Artificial Intelligence and Data Science,Delhi,IIIT Hyderabad
+89,64.24,84.56,Mechanical Engineering,Karnataka,Shiv Nadar University
+53,81.25,95.13,Chemical Engineering,West Bengal,NIT Trichy
+60,75.83,92.51,Chemical Engineering,Rajasthan,Jadavpur University
+80,84.52,70.71,Electrical Engineering,Andhra Pradesh,VJTI Mumbai
+92,92.22,55.62,Artificial Intelligence and Data Science,Delhi,IIIT Hyderabad
+81,71.98,53.78,Artificial Intelligence and Data Science,Andhra Pradesh,IIT Madras
+76,98.47,78.85,Artificial Intelligence and Data Science,Maharashtra,IIT Kharagpur
+79,81.42,82.12,Civil Engineering,Rajasthan,IIT Kharagpur
+92,84.73,92.48,Electronics and Telecommunication,Karnataka,Shiv Nadar University
+51,87.22,64.62,Artificial Intelligence and Data Science,West Bengal,IIT Kanpur
+98,86.66,58.37,Artificial Intelligence and Data Science,Maharashtra,VNIT Nagpur
+58,80.43,68.95,Civil Engineering,Maharashtra,MIT Pune
+77,77.15,67.68,Electrical Engineering,Uttar Pradesh,VJTI Mumbai
+80,62.15,56.62,Mechanical Engineering,Uttar Pradesh,Anna University
+83,60.88,83.61,Computer Science and Engineering,Uttar Pradesh,MIT Pune
+64,74.31,75.43,Electrical Engineering,Delhi,NIT Trichy
+97,73.34,86.05,Artificial Intelligence and Data Science,Delhi,COEP Pune
+74,75.5,67.63,Computer Science and Engineering,Uttar Pradesh,Delhi Technological University
+85,65.53,66.28,Artificial Intelligence and Data Science,Madhya Pradesh,VJTI Mumbai
+57,89.52,73.62,Information Technology,Uttar Pradesh,COEP Pune
+58,94.27,93.86,Artificial Intelligence and Data Science,Maharashtra,COEP Pune
+86,97.54,52.01,Information Technology,West Bengal,Jadavpur University
+97,79.69,90.23,Electronics and Telecommunication,Rajasthan,IIT Delhi
+94,88.03,68.45,Electronics and Telecommunication,Uttar Pradesh,NIT Trichy
+88,94.21,92.72,Electronics and Telecommunication,Karnataka,NIT Surathkal
+81,76.73,90.1,Civil Engineering,Maharashtra,NIT Trichy
+66,72.37,67.43,Electrical Engineering,Karnataka,Manipal Institute of Technology
+84,97.46,84.69,Mechanical Engineering,Maharashtra,COEP Pune
+86,80.62,57.98,Electronics and Telecommunication,Tamil Nadu,Jadavpur University
+68,79.89,94.81,Electrical Engineering,Karnataka,MIT Pune
+93,67.13,70.22,Civil Engineering,Madhya Pradesh,MIT Pune
+78,64.33,72.78,Electrical Engineering,Tamil Nadu,VNIT Nagpur
+56,93.68,85.28,Electrical Engineering,Rajasthan,Shiv Nadar University
+77,84.56,91.03,Electronics and Telecommunication,Karnataka,VJTI Mumbai
+58,73.03,61.81,Computer Science and Engineering,Madhya Pradesh,COEP Pune
+77,67.67,83.06,Civil Engineering,Maharashtra,NIT Trichy
+55,82.21,69.6,Mechanical Engineering,Uttar Pradesh,NIT Trichy
+78,83.35,68.43,Computer Science and Engineering,Madhya Pradesh,Jadavpur University
+66,68.28,84.49,Electrical Engineering,Maharashtra,IIT Bombay
+65,94.05,69.36,Chemical Engineering,Gujarat,IIT Delhi
+72,63.37,67.3,Electrical Engineering,Karnataka,Delhi Technological University
+80,74.24,91.79,Computer Science and Engineering,Tamil Nadu,NIT Trichy
+52,87.21,55.06,Electrical Engineering,Gujarat,IIIT Hyderabad
+70,70.96,83.79,Chemical Engineering,Delhi,NIT Surathkal
+75,93.1,62.43,Mechanical Engineering,Rajasthan,IIT Kanpur
+85,89.59,50.77,Information Technology,Karnataka,VJTI Mumbai
+91,91.55,58.34,Electronics and Telecommunication,Gujarat,Delhi Technological University
+86,64.76,80.33,Information Technology,Andhra Pradesh,IIIT Hyderabad
+71,65.62,85.45,Chemical Engineering,Uttar Pradesh,IIIT Hyderabad
+91,71.46,51.05,Artificial Intelligence and Data Science,Tamil Nadu,IIIT Hyderabad
+61,80.72,51.82,Mechanical Engineering,Uttar Pradesh,IIT Madras
+91,89.91,95.12,Electronics and Telecommunication,West Bengal,Delhi Technological University
+62,93.45,53.66,Information Technology,Delhi,NIT Trichy
+60,88.17,94.7,Computer Science and Engineering,Maharashtra,COEP Pune
+65,97.13,61.41,Chemical Engineering,West Bengal,IIT Madras
+57,89.54,86.99,Mechanical Engineering,Gujarat,NIT Surathkal
+89,72.25,65.48,Information Technology,Madhya Pradesh,BITS Pilani
+89,70.6,92.93,Civil Engineering,Delhi,IIT Kharagpur
+94,87.84,85.02,Computer Science and Engineering,Uttar Pradesh,NIT Trichy
+51,67.71,70.09,Artificial Intelligence and Data Science,Rajasthan,BITS Pilani
+79,63.71,53.81,Electrical Engineering,Maharashtra,Anna University
+79,81.28,86.63,Mechanical Engineering,Andhra Pradesh,COEP Pune
+61,92.86,80.84,Chemical Engineering,Karnataka,NIT Surathkal
+59,64.05,50.15,Civil Engineering,Uttar Pradesh,VNIT Nagpur
+93,91.67,50.47,Mechanical Engineering,Rajasthan,IIT Kanpur
+60,92.45,90.43,Information Technology,Tamil Nadu,IIT Madras
+64,79.29,62.97,Electrical Engineering,Madhya Pradesh,IIT Delhi
+65,62.29,81.8,Information Technology,Rajasthan,Manipal Institute of Technology
+66,66.98,72.71,Computer Science and Engineering,Tamil Nadu,COEP Pune
+75,88.29,93.16,Electronics and Telecommunication,Rajasthan,SRM University
+51,88.46,95.84,Information Technology,West Bengal,IIT Kharagpur
+99,95.93,99.83,Civil Engineering,Maharashtra,IIT Bombay
+61,83.3,57.68,Information Technology,Maharashtra,NIT Trichy
+75,64.96,93.14,Electronics and Telecommunication,Andhra Pradesh,NIT Trichy
+72,64.86,63.3,Computer Science and Engineering,West Bengal,IIT Bombay
+67,88.84,79.53,Electrical Engineering,Tamil Nadu,IIIT Hyderabad
+81,67.35,75.28,Information Technology,Maharashtra,Shiv Nadar University
+98,73.13,50.9,Artificial Intelligence and Data Science,Rajasthan,Jadavpur University
+87,79.48,96.63,Artificial Intelligence and Data Science,Karnataka,IIT Kanpur
+96,60.99,53.92,Civil Engineering,Delhi,Manipal Institute of Technology
+52,69.95,84.4,Chemical Engineering,Karnataka,IIT Bombay
+87,76.31,89.24,Mechanical Engineering,Delhi,Jadavpur University
+52,71.18,89.76,Electronics and Telecommunication,Andhra Pradesh,Delhi Technological University
+79,65.45,56.77,Civil Engineering,Gujarat,Jadavpur University
+50,89.11,72.37,Electrical Engineering,Gujarat,Manipal Institute of Technology
+79,92.52,91.46,Chemical Engineering,Rajasthan,BITS Pilani
+94,70.3,65.13,Chemical Engineering,Tamil Nadu,IIT Bombay
+81,90.97,73.38,Chemical Engineering,Maharashtra,IIT Bombay
+77,75.42,63.64,Computer Science and Engineering,West Bengal,NIT Surathkal
+70,80.26,73.17,Electronics and Telecommunication,Uttar Pradesh,MIT Pune
+95,94.23,94.38,Mechanical Engineering,Maharashtra,Manipal Institute of Technology
+62,89.99,72.75,Computer Science and Engineering,Karnataka,IIT Madras
+76,92.2,77.79,Civil Engineering,West Bengal,BITS Pilani
+85,65.47,70.19,Electronics and Telecommunication,Andhra Pradesh,PES University
+56,62.79,73.0,Mechanical Engineering,Gujarat,VJTI Mumbai
+71,95.73,50.76,Artificial Intelligence and Data Science,Gujarat,MIT Pune
+59,75.51,64.18,Mechanical Engineering,Karnataka,NIT Trichy
+88,71.51,71.82,Civil Engineering,Madhya Pradesh,PES University
+64,88.98,81.68,Computer Science and Engineering,Madhya Pradesh,Jadavpur University
+64,93.45,72.5,Civil Engineering,Delhi,PES University
+53,94.49,66.89,Mechanical Engineering,West Bengal,IIT Madras
+81,72.64,69.4,Civil Engineering,Maharashtra,VJTI Mumbai
+72,94.08,62.11,Chemical Engineering,Gujarat,Shiv Nadar University
+55,61.64,96.22,Electronics and Telecommunication,Delhi,VNIT Nagpur
+73,61.99,76.08,Electronics and Telecommunication,Karnataka,VJTI Mumbai
+69,84.93,50.67,Computer Science and Engineering,Madhya Pradesh,VNIT Nagpur
+86,62.52,50.97,Computer Science and Engineering,Uttar Pradesh,Jadavpur University
+69,72.98,98.64,Electronics and Telecommunication,Andhra Pradesh,Manipal Institute of Technology
+61,86.9,61.07,Mechanical Engineering,Uttar Pradesh,NIT Surathkal
+82,73.49,90.27,Electronics and Telecommunication,Karnataka,IIT Kharagpur
+77,67.18,52.91,Computer Science and Engineering,Andhra Pradesh,VJTI Mumbai
+57,71.25,96.05,Artificial Intelligence and Data Science,Maharashtra,Shiv Nadar University
+50,78.3,93.71,Electronics and Telecommunication,Rajasthan,SRM University
+86,79.01,78.55,Mechanical Engineering,Gujarat,PES University
+71,91.31,50.45,Electrical Engineering,Karnataka,IIIT Hyderabad
+55,90.0,62.89,Chemical Engineering,Uttar Pradesh,Manipal Institute of Technology
+70,78.27,70.34,Electronics and Telecommunication,Madhya Pradesh,Delhi Technological University
+81,93.82,73.0,Chemical Engineering,West Bengal,COEP Pune
+84,64.57,64.88,Information Technology,Tamil Nadu,NIT Trichy
+64,70.21,51.65,Mechanical Engineering,Uttar Pradesh,NIT Trichy
+54,93.11,79.5,Information Technology,Delhi,COEP Pune
+95,75.12,76.2,Information Technology,Andhra Pradesh,Anna University
+99,99.24,64.15,Chemical Engineering,Karnataka,VNIT Nagpur
+97,78.65,51.9,Electrical Engineering,West Bengal,Delhi Technological University
+55,91.67,99.72,Artificial Intelligence and Data Science,West Bengal,IIT Kanpur
+74,76.09,74.09,Information Technology,Maharashtra,Anna University
+95,76.99,87.79,Mechanical Engineering,Uttar Pradesh,Jadavpur University
+89,75.31,72.61,Mechanical Engineering,Uttar Pradesh,PES University
+78,88.76,52.16,Electronics and Telecommunication,West Bengal,Delhi Technological University
+56,81.9,65.48,Civil Engineering,Tamil Nadu,VNIT Nagpur
+89,97.74,66.0,Artificial Intelligence and Data Science,Andhra Pradesh,Shiv Nadar University
+62,70.03,91.91,Electrical Engineering,Maharashtra,Jadavpur University
+87,64.02,82.7,Information Technology,Maharashtra,IIT Kanpur
+67,75.73,63.77,Mechanical Engineering,Maharashtra,BITS Pilani
+51,84.66,98.38,Computer Science and Engineering,Andhra Pradesh,IIT Bombay
+57,94.42,66.07,Computer Science and Engineering,Maharashtra,NIT Trichy
+60,73.84,99.9,Civil Engineering,Gujarat,Manipal Institute of Technology
+82,86.14,99.8,Electrical Engineering,Maharashtra,SRM University
+87,74.0,59.56,Information Technology,Andhra Pradesh,COEP Pune
+97,84.68,65.63,Civil Engineering,Rajasthan,SRM University
+76,95.38,74.3,Electronics and Telecommunication,Tamil Nadu,IIT Bombay
+69,69.25,83.2,Electrical Engineering,Delhi,Manipal Institute of Technology
+61,76.17,76.4,Civil Engineering,Uttar Pradesh,Delhi Technological University
+92,99.72,98.46,Electrical Engineering,Delhi,VJTI Mumbai
+80,94.73,86.19,Information Technology,Andhra Pradesh,Manipal Institute of Technology
+76,82.58,60.6,Information Technology,Uttar Pradesh,IIT Kharagpur
+81,80.66,55.25,Mechanical Engineering,Rajasthan,Shiv Nadar University
+59,71.38,84.41,Electronics and Telecommunication,Karnataka,COEP Pune
+52,80.68,57.92,Electrical Engineering,Andhra Pradesh,COEP Pune
+94,93.92,89.38,Civil Engineering,Andhra Pradesh,Manipal Institute of Technology
+76,87.4,65.55,Electronics and Telecommunication,Madhya Pradesh,IIT Delhi
+84,71.6,66.34,Computer Science and Engineering,West Bengal,SRM University
+80,68.06,50.54,Civil Engineering,Delhi,VJTI Mumbai
+64,70.61,85.04,Artificial Intelligence and Data Science,Madhya Pradesh,MIT Pune
+65,66.79,55.66,Electrical Engineering,Rajasthan,Manipal Institute of Technology
+62,63.82,88.64,Artificial Intelligence and Data Science,Maharashtra,IIT Bombay
+98,76.76,74.59,Mechanical Engineering,Karnataka,Delhi Technological University
+84,64.53,89.21,Chemical Engineering,Tamil Nadu,Shiv Nadar University
+60,66.87,79.19,Information Technology,Madhya Pradesh,IIT Kharagpur
+70,81.89,54.12,Electronics and Telecommunication,Maharashtra,VNIT Nagpur
+60,66.58,88.27,Electronics and Telecommunication,West Bengal,VNIT Nagpur
+79,62.55,53.49,Chemical Engineering,Gujarat,IIT Kanpur
+97,72.69,73.93,Computer Science and Engineering,Madhya Pradesh,IIT Delhi
+84,68.81,58.62,Computer Science and Engineering,Maharashtra,SRM University
+71,80.61,87.61,Information Technology,Maharashtra,Anna University
+87,64.09,95.57,Computer Science and Engineering,Tamil Nadu,IIT Delhi
+80,90.06,77.7,Chemical Engineering,Maharashtra,Delhi Technological University
+63,96.24,76.35,Electrical Engineering,Karnataka,VNIT Nagpur
+73,89.73,88.19,Mechanical Engineering,Karnataka,BITS Pilani
+99,81.31,50.25,Civil Engineering,Maharashtra,IIT Kharagpur
+98,94.42,95.88,Electrical Engineering,Uttar Pradesh,Shiv Nadar University
+81,87.79,59.87,Information Technology,Madhya Pradesh,NIT Surathkal
+85,60.42,99.2,Computer Science and Engineering,Rajasthan,IIIT Hyderabad
+81,75.76,86.81,Information Technology,Maharashtra,COEP Pune
+64,94.03,88.7,Information Technology,Madhya Pradesh,IIIT Hyderabad
+92,73.83,82.8,Computer Science and Engineering,Andhra Pradesh,IIIT Hyderabad
+84,61.41,73.58,Mechanical Engineering,West Bengal,IIT Delhi
+52,89.84,78.58,Electronics and Telecommunication,West Bengal,Shiv Nadar University
+65,92.07,52.32,Mechanical Engineering,Karnataka,IIT Delhi
+54,66.42,81.19,Electrical Engineering,Tamil Nadu,IIT Bombay
+70,81.49,81.3,Computer Science and Engineering,Madhya Pradesh,VJTI Mumbai
+59,67.68,94.55,Electronics and Telecommunication,Maharashtra,Jadavpur University
+68,88.76,75.28,Mechanical Engineering,Andhra Pradesh,VJTI Mumbai
+74,70.86,53.86,Information Technology,Rajasthan,IIIT Hyderabad
+53,72.65,65.31,Mechanical Engineering,Maharashtra,IIT Delhi
+78,93.79,82.77,Chemical Engineering,Karnataka,IIT Kanpur
+68,79.05,61.96,Artificial Intelligence and Data Science,Gujarat,IIT Kharagpur
+92,86.78,64.02,Electrical Engineering,Madhya Pradesh,Anna University
+51,76.09,91.02,Mechanical Engineering,Gujarat,NIT Trichy
+59,71.92,79.21,Mechanical Engineering,Rajasthan,MIT Pune
+92,85.01,75.42,Mechanical Engineering,Maharashtra,Manipal Institute of Technology
+74,66.19,65.92,Electrical Engineering,Karnataka,Delhi Technological University
+69,74.92,86.54,Electrical Engineering,Gujarat,Manipal Institute of Technology
+97,68.36,64.38,Artificial Intelligence and Data Science,Karnataka,NIT Trichy
+68,87.82,86.85,Civil Engineering,Andhra Pradesh,Shiv Nadar University
+72,97.76,53.5,Electronics and Telecommunication,Tamil Nadu,VNIT Nagpur
+73,99.81,93.22,Computer Science and Engineering,West Bengal,IIT Kanpur
+60,78.01,74.97,Chemical Engineering,Delhi,Jadavpur University
+95,70.1,71.92,Chemical Engineering,Uttar Pradesh,COEP Pune
+83,77.71,80.55,Computer Science and Engineering,Uttar Pradesh,Manipal Institute of Technology
+77,93.88,81.2,Information Technology,West Bengal,PES University
+54,68.24,56.6,Chemical Engineering,Rajasthan,Delhi Technological University
+54,98.07,87.8,Mechanical Engineering,Gujarat,IIT Delhi
+70,73.67,63.79,Information Technology,Delhi,VNIT Nagpur
+61,99.42,95.24,Computer Science and Engineering,Delhi,SRM University
+99,93.54,90.88,Information Technology,Tamil Nadu,MIT Pune
+53,92.33,67.31,Computer Science and Engineering,West Bengal,IIT Kharagpur
+98,72.71,90.38,Electrical Engineering,Maharashtra,Anna University
+91,60.35,67.82,Civil Engineering,Andhra Pradesh,PES University
+69,75.28,55.05,Computer Science and Engineering,Andhra Pradesh,Delhi Technological University
+87,72.07,98.08,Electrical Engineering,Uttar Pradesh,SRM University
+74,61.5,82.62,Artificial Intelligence and Data Science,Madhya Pradesh,IIT Madras
+63,80.21,72.8,Civil Engineering,Madhya Pradesh,Delhi Technological University
+60,76.12,69.88,Civil Engineering,Madhya Pradesh,NIT Surathkal
+81,85.38,66.23,Chemical Engineering,Madhya Pradesh,IIT Delhi
+60,84.84,99.06,Artificial Intelligence and Data Science,Gujarat,Jadavpur University
+67,64.83,56.74,Electronics and Telecommunication,Maharashtra,PES University
+76,99.07,65.74,Electrical Engineering,Delhi,SRM University
+67,67.48,74.27,Electronics and Telecommunication,Tamil Nadu,Delhi Technological University
+72,77.81,73.9,Mechanical Engineering,Madhya Pradesh,Manipal Institute of Technology
+60,79.52,73.56,Civil Engineering,Rajasthan,Manipal Institute of Technology
+70,92.51,58.79,Electrical Engineering,Andhra Pradesh,MIT Pune
+93,63.97,57.25,Electronics and Telecommunication,West Bengal,BITS Pilani
+54,77.14,62.74,Computer Science and Engineering,Madhya Pradesh,NIT Trichy
+72,85.13,95.72,Information Technology,Karnataka,NIT Surathkal
+90,68.6,55.65,Artificial Intelligence and Data Science,West Bengal,PES University
+74,85.09,87.86,Electrical Engineering,Delhi,SRM University
+90,96.94,87.87,Chemical Engineering,Andhra Pradesh,VNIT Nagpur
+59,99.89,90.48,Civil Engineering,Tamil Nadu,COEP Pune
+71,61.3,94.32,Electrical Engineering,Maharashtra,Delhi Technological University
+68,69.42,63.15,Civil Engineering,Rajasthan,IIT Delhi
+50,72.41,61.23,Civil Engineering,Rajasthan,Jadavpur University
+56,75.96,73.27,Electronics and Telecommunication,Tamil Nadu,Delhi Technological University
+53,69.69,63.25,Information Technology,Rajasthan,Anna University
+50,68.14,86.71,Electronics and Telecommunication,Tamil Nadu,NIT Trichy
+64,98.17,81.79,Electrical Engineering,Gujarat,IIT Kanpur
+89,96.73,93.74,Mechanical Engineering,Delhi,Anna University
+61,61.88,54.14,Mechanical Engineering,Delhi,IIT Delhi
+71,73.55,95.75,Information Technology,Maharashtra,Shiv Nadar University
+71,76.2,64.66,Information Technology,Rajasthan,COEP Pune
+99,69.56,74.53,Electronics and Telecommunication,Maharashtra,BITS Pilani
+96,85.15,71.93,Electronics and Telecommunication,Andhra Pradesh,PES University
+66,85.61,88.01,Electrical Engineering,West Bengal,SRM University
+78,94.01,71.01,Civil Engineering,Rajasthan,NIT Surathkal
+95,89.63,97.17,Information Technology,Maharashtra,NIT Trichy
+63,81.7,95.12,Electrical Engineering,Karnataka,MIT Pune
+99,86.14,93.6,Electrical Engineering,Karnataka,IIT Madras
+69,70.96,53.56,Chemical Engineering,Uttar Pradesh,IIT Delhi
+99,83.72,92.7,Computer Science and Engineering,West Bengal,Anna University
+97,79.56,89.07,Mechanical Engineering,Rajasthan,Jadavpur University
+82,65.33,55.17,Computer Science and Engineering,Tamil Nadu,NIT Surathkal
+92,69.7,55.37,Mechanical Engineering,Uttar Pradesh,IIT Madras
+64,71.66,55.06,Chemical Engineering,Karnataka,VJTI Mumbai
+61,96.96,50.57,Chemical Engineering,Maharashtra,IIT Kanpur
+89,69.21,77.43,Chemical Engineering,Rajasthan,NIT Trichy
+69,71.57,98.66,Information Technology,Andhra Pradesh,IIT Kharagpur
+79,74.77,71.93,Chemical Engineering,Karnataka,VJTI Mumbai
+87,86.54,77.03,Computer Science and Engineering,Gujarat,PES University
+52,64.73,98.39,Chemical Engineering,Tamil Nadu,Anna University
+77,98.15,62.76,Mechanical Engineering,Uttar Pradesh,VNIT Nagpur
+75,94.61,92.91,Chemical Engineering,Andhra Pradesh,IIT Madras
+79,83.08,77.31,Chemical Engineering,Karnataka,VNIT Nagpur
+62,86.95,78.47,Information Technology,Rajasthan,Anna University
+62,60.67,67.16,Chemical Engineering,Tamil Nadu,Manipal Institute of Technology
+51,73.55,78.07,Mechanical Engineering,Gujarat,IIT Madras
+86,91.82,53.66,Mechanical Engineering,Karnataka,IIT Kanpur
+98,63.1,88.22,Electronics and Telecommunication,Tamil Nadu,IIT Bombay
+87,71.29,64.23,Artificial Intelligence and Data Science,Tamil Nadu,COEP Pune
+51,83.41,94.37,Civil Engineering,Delhi,IIT Kanpur
+85,70.25,68.39,Information Technology,West Bengal,Shiv Nadar University
+75,97.35,57.14,Artificial Intelligence and Data Science,Tamil Nadu,COEP Pune
+60,65.24,84.79,Mechanical Engineering,Madhya Pradesh,NIT Trichy
+57,91.89,58.23,Civil Engineering,Karnataka,NIT Surathkal
+93,80.31,87.68,Information Technology,Andhra Pradesh,IIT Madras
+89,90.01,98.4,Civil Engineering,Gujarat,Manipal Institute of Technology
+92,72.43,88.97,Electrical Engineering,Gujarat,IIT Bombay
+71,80.57,51.12,Electronics and Telecommunication,Uttar Pradesh,Manipal Institute of Technology
+69,94.26,79.99,Electrical Engineering,Maharashtra,IIT Delhi
+57,78.67,84.76,Artificial Intelligence and Data Science,Tamil Nadu,IIT Bombay
+78,74.39,91.26,Computer Science and Engineering,Delhi,BITS Pilani
+89,81.44,52.8,Chemical Engineering,Tamil Nadu,Delhi Technological University
+75,88.69,74.0,Civil Engineering,Uttar Pradesh,MIT Pune
+79,77.74,76.76,Information Technology,Rajasthan,SRM University
+66,97.55,58.45,Computer Science and Engineering,Delhi,PES University
+69,71.79,66.12,Civil Engineering,Delhi,BITS Pilani
+65,79.01,72.01,Computer Science and Engineering,Maharashtra,NIT Trichy
+95,90.27,91.65,Mechanical Engineering,Karnataka,IIT Delhi
+92,87.56,96.46,Information Technology,Karnataka,Anna University
+56,94.54,81.41,Mechanical Engineering,Gujarat,NIT Surathkal
+65,99.86,69.74,Mechanical Engineering,West Bengal,VNIT Nagpur
+94,77.07,62.7,Electronics and Telecommunication,West Bengal,Anna University
+96,64.44,99.1,Artificial Intelligence and Data Science,Madhya Pradesh,Jadavpur University
+97,61.22,99.14,Computer Science and Engineering,Andhra Pradesh,Jadavpur University
+76,89.07,96.24,Electronics and Telecommunication,Karnataka,IIT Kharagpur
+72,94.95,89.28,Mechanical Engineering,Andhra Pradesh,IIT Kanpur
+73,68.83,66.29,Computer Science and Engineering,Maharashtra,IIT Kharagpur
+58,66.34,90.84,Mechanical Engineering,Rajasthan,Anna University
+84,62.49,70.44,Computer Science and Engineering,Andhra Pradesh,IIT Bombay
+69,92.9,66.34,Electrical Engineering,Madhya Pradesh,VNIT Nagpur
+86,72.45,87.24,Chemical Engineering,Maharashtra,SRM University
+91,76.06,53.98,Mechanical Engineering,Madhya Pradesh,Anna University
+66,80.1,52.43,Electronics and Telecommunication,Maharashtra,SRM University
+96,93.57,72.39,Mechanical Engineering,Tamil Nadu,Manipal Institute of Technology
+80,86.03,72.28,Artificial Intelligence and Data Science,Delhi,PES University
+57,84.6,94.77,Electronics and Telecommunication,Gujarat,SRM University
+64,67.03,56.31,Electronics and Telecommunication,Rajasthan,VNIT Nagpur
+80,80.52,56.16,Chemical Engineering,West Bengal,MIT Pune
+79,88.61,57.37,Computer Science and Engineering,Uttar Pradesh,MIT Pune
+95,98.92,51.49,Civil Engineering,West Bengal,VJTI Mumbai
+69,68.05,53.59,Information Technology,West Bengal,PES University
+88,60.38,82.99,Civil Engineering,Tamil Nadu,IIIT Hyderabad
+61,63.01,71.57,Information Technology,West Bengal,IIT Bombay
+98,75.03,88.17,Civil Engineering,Delhi,IIT Bombay
+66,92.81,99.62,Mechanical Engineering,Uttar Pradesh,IIT Delhi
+91,60.29,82.95,Civil Engineering,Rajasthan,PES University
+79,78.26,52.52,Mechanical Engineering,Andhra Pradesh,IIT Bombay
+78,73.17,55.23,Electrical Engineering,Tamil Nadu,VJTI Mumbai
+68,62.1,94.04,Mechanical Engineering,Karnataka,NIT Trichy
+95,78.0,76.37,Computer Science and Engineering,Delhi,IIT Kharagpur
+60,70.19,91.23,Civil Engineering,Karnataka,MIT Pune
+83,74.07,92.82,Artificial Intelligence and Data Science,Maharashtra,MIT Pune
+99,88.22,96.37,Information Technology,Gujarat,VJTI Mumbai
+56,80.86,97.48,Electrical Engineering,Rajasthan,IIT Madras
+93,64.98,77.74,Chemical Engineering,Madhya Pradesh,IIT Kanpur
+83,98.45,67.05,Mechanical Engineering,West Bengal,SRM University
+69,85.43,98.08,Mechanical Engineering,Uttar Pradesh,IIT Kanpur
+99,90.63,77.36,Civil Engineering,Tamil Nadu,Anna University
+87,63.17,53.21,Electrical Engineering,Karnataka,IIT Delhi
+73,61.88,82.13,Mechanical Engineering,Madhya Pradesh,Shiv Nadar University
+59,60.78,79.38,Electrical Engineering,Andhra Pradesh,SRM University
+81,67.55,94.78,Chemical Engineering,Maharashtra,IIT Bombay
+64,76.57,82.65,Chemical Engineering,Andhra Pradesh,PES University
+86,97.42,67.45,Artificial Intelligence and Data Science,Gujarat,IIIT Hyderabad
+69,78.28,98.3,Mechanical Engineering,Maharashtra,PES University
+52,71.61,90.07,Electronics and Telecommunication,Tamil Nadu,IIIT Hyderabad
+86,82.47,81.51,Computer Science and Engineering,Delhi,IIT Kanpur
+89,64.48,64.64,Computer Science and Engineering,Tamil Nadu,PES University
+57,84.37,68.67,Mechanical Engineering,West Bengal,BITS Pilani
+89,82.73,83.49,Computer Science and Engineering,Tamil Nadu,IIT Madras
+93,91.67,53.6,Computer Science and Engineering,Andhra Pradesh,COEP Pune
+72,99.46,62.83,Artificial Intelligence and Data Science,West Bengal,IIT Kanpur
+89,70.03,85.69,Mechanical Engineering,Maharashtra,IIT Kharagpur
+60,80.38,74.0,Computer Science and Engineering,Maharashtra,IIT Bombay
+95,96.35,70.12,Computer Science and Engineering,Andhra Pradesh,Delhi Technological University
+57,91.4,57.57,Civil Engineering,Uttar Pradesh,BITS Pilani
+78,79.49,72.09,Information Technology,Gujarat,IIT Delhi
+79,97.81,88.53,Mechanical Engineering,Uttar Pradesh,IIT Delhi
+59,62.29,63.2,Computer Science and Engineering,Karnataka,VJTI Mumbai
+88,97.23,50.27,Chemical Engineering,Andhra Pradesh,VJTI Mumbai
+77,62.02,83.42,Electronics and Telecommunication,Rajasthan,IIT Delhi
+98,81.89,98.62,Mechanical Engineering,Gujarat,SRM University
+85,95.61,80.34,Information Technology,Delhi,VJTI Mumbai
+62,70.51,55.99,Electronics and Telecommunication,Tamil Nadu,IIT Kharagpur
+81,78.89,66.03,Mechanical Engineering,Madhya Pradesh,VNIT Nagpur
+85,72.97,93.37,Chemical Engineering,Rajasthan,VJTI Mumbai
+86,98.08,61.63,Electrical Engineering,Madhya Pradesh,VNIT Nagpur
+75,92.94,80.38,Artificial Intelligence and Data Science,Karnataka,IIT Delhi
+71,88.35,70.13,Civil Engineering,Andhra Pradesh,COEP Pune
+53,83.5,60.39,Civil Engineering,Gujarat,Manipal Institute of Technology
+80,92.82,90.66,Electronics and Telecommunication,Uttar Pradesh,BITS Pilani
+67,75.69,87.13,Computer Science and Engineering,Madhya Pradesh,Manipal Institute of Technology
+87,77.9,83.07,Chemical Engineering,Andhra Pradesh,NIT Trichy
+73,89.19,61.81,Electronics and Telecommunication,Delhi,BITS Pilani
+72,74.31,54.89,Artificial Intelligence and Data Science,Karnataka,NIT Surathkal
+71,62.56,78.8,Electrical Engineering,Maharashtra,Manipal Institute of Technology
+51,62.97,77.68,Chemical Engineering,Madhya Pradesh,Manipal Institute of Technology
+80,64.61,59.42,Electrical Engineering,Karnataka,BITS Pilani
+60,94.78,52.81,Computer Science and Engineering,Andhra Pradesh,NIT Trichy
+77,78.88,54.03,Computer Science and Engineering,Gujarat,IIT Kharagpur
+95,88.51,99.63,Computer Science and Engineering,Gujarat,Delhi Technological University
+81,75.71,89.17,Information Technology,Maharashtra,NIT Trichy
+54,70.35,96.09,Information Technology,Karnataka,Manipal Institute of Technology
+87,73.88,59.75,Information Technology,West Bengal,IIT Bombay
+59,91.76,98.02,Electronics and Telecommunication,Rajasthan,IIIT Hyderabad
+89,85.0,57.13,Information Technology,Maharashtra,Delhi Technological University
+95,97.5,75.45,Electronics and Telecommunication,Rajasthan,SRM University
+73,87.18,91.48,Chemical Engineering,Delhi,SRM University
+84,82.8,67.49,Information Technology,Karnataka,Anna University
+93,84.4,71.24,Mechanical Engineering,Gujarat,Shiv Nadar University
+97,97.69,56.41,Chemical Engineering,West Bengal,COEP Pune
+72,91.52,56.14,Electronics and Telecommunication,Karnataka,IIT Bombay
+66,60.96,80.97,Electrical Engineering,Andhra Pradesh,Anna University
+50,81.36,83.77,Electrical Engineering,West Bengal,VJTI Mumbai
+80,87.53,88.86,Civil Engineering,Uttar Pradesh,IIT Bombay
+80,89.94,77.83,Artificial Intelligence and Data Science,Maharashtra,COEP Pune
+91,68.52,82.28,Computer Science and Engineering,Andhra Pradesh,NIT Surathkal
+91,94.68,50.68,Civil Engineering,Madhya Pradesh,IIT Kharagpur
+83,98.22,58.11,Electrical Engineering,Gujarat,Delhi Technological University
+58,69.47,99.24,Mechanical Engineering,Karnataka,Jadavpur University
+71,95.3,53.8,Electronics and Telecommunication,Delhi,COEP Pune
+62,63.88,83.93,Civil Engineering,Maharashtra,COEP Pune
+74,62.23,58.8,Artificial Intelligence and Data Science,Tamil Nadu,Delhi Technological University
+97,65.17,85.83,Artificial Intelligence and Data Science,Andhra Pradesh,PES University
+67,62.31,85.29,Artificial Intelligence and Data Science,Andhra Pradesh,IIT Madras
+61,93.79,61.71,Electronics and Telecommunication,Uttar Pradesh,NIT Surathkal
+89,62.36,63.48,Computer Science and Engineering,Andhra Pradesh,IIT Madras
+66,70.86,82.73,Electronics and Telecommunication,Gujarat,BITS Pilani
+64,64.15,69.5,Electrical Engineering,Andhra Pradesh,Delhi Technological University
+91,71.81,59.73,Mechanical Engineering,Tamil Nadu,Shiv Nadar University
+64,63.62,86.58,Electrical Engineering,Uttar Pradesh,VJTI Mumbai
+64,86.71,57.71,Electrical Engineering,West Bengal,IIT Madras
+88,65.33,92.77,Artificial Intelligence and Data Science,Andhra Pradesh,Jadavpur University
+62,94.07,75.73,Electrical Engineering,Gujarat,NIT Surathkal
+66,92.68,55.28,Information Technology,Gujarat,Anna University
+81,60.55,84.7,Electrical Engineering,Maharashtra,MIT Pune
+58,95.82,75.95,Computer Science and Engineering,Rajasthan,Anna University
+89,61.16,64.9,Civil Engineering,Gujarat,Shiv Nadar University
+69,69.58,71.12,Electronics and Telecommunication,Delhi,IIT Delhi
+75,61.3,64.91,Electrical Engineering,West Bengal,NIT Trichy
+76,73.43,63.15,Chemical Engineering,Rajasthan,IIT Madras
+70,80.55,58.18,Chemical Engineering,West Bengal,Delhi Technological University
+67,91.86,68.13,Electrical Engineering,Tamil Nadu,IIT Kharagpur
+62,73.52,62.55,Electrical Engineering,West Bengal,SRM University
+65,88.21,84.16,Civil Engineering,Delhi,BITS Pilani
+58,67.5,84.19,Information Technology,Rajasthan,NIT Surathkal
+61,90.02,75.09,Information Technology,Maharashtra,Shiv Nadar University
+93,69.44,88.89,Chemical Engineering,Maharashtra,PES University
+87,65.74,92.06,Computer Science and Engineering,Delhi,IIT Madras
+68,67.41,78.98,Computer Science and Engineering,Andhra Pradesh,Manipal Institute of Technology
+56,67.28,80.94,Artificial Intelligence and Data Science,Andhra Pradesh,SRM University
+84,80.51,64.14,Artificial Intelligence and Data Science,Gujarat,Shiv Nadar University
+97,93.78,94.73,Electronics and Telecommunication,West Bengal,SRM University
+67,63.18,51.21,Artificial Intelligence and Data Science,Andhra Pradesh,COEP Pune
+65,88.27,67.43,Electrical Engineering,Karnataka,SRM University
+88,86.17,86.08,Civil Engineering,Tamil Nadu,Manipal Institute of Technology
+53,94.89,54.0,Chemical Engineering,Tamil Nadu,NIT Surathkal
+74,69.76,59.16,Civil Engineering,Gujarat,IIT Bombay
+81,78.0,79.46,Electronics and Telecommunication,Uttar Pradesh,IIT Delhi
+89,97.02,77.99,Mechanical Engineering,Tamil Nadu,Jadavpur University
+62,86.39,86.94,Electrical Engineering,Andhra Pradesh,VNIT Nagpur
+94,75.55,90.62,Chemical Engineering,Andhra Pradesh,VJTI Mumbai
+66,65.26,56.43,Computer Science and Engineering,Uttar Pradesh,Jadavpur University
+98,70.5,50.92,Computer Science and Engineering,Karnataka,IIIT Hyderabad
+86,83.24,84.48,Artificial Intelligence and Data Science,Maharashtra,NIT Trichy
+55,88.72,65.07,Electronics and Telecommunication,Karnataka,PES University
+68,64.98,81.29,Electrical Engineering,Andhra Pradesh,NIT Surathkal
+62,83.98,57.53,Electronics and Telecommunication,Gujarat,Jadavpur University
+75,82.01,73.45,Information Technology,Madhya Pradesh,VJTI Mumbai
+63,80.55,75.22,Computer Science and Engineering,Rajasthan,COEP Pune
+80,87.6,79.25,Electrical Engineering,Maharashtra,Manipal Institute of Technology
+53,93.49,75.65,Computer Science and Engineering,Gujarat,SRM University
+88,72.92,74.78,Civil Engineering,Andhra Pradesh,IIT Delhi
+57,95.55,66.63,Mechanical Engineering,Madhya Pradesh,MIT Pune
+74,66.42,53.56,Mechanical Engineering,Madhya Pradesh,NIT Trichy
+62,66.92,54.48,Electrical Engineering,Madhya Pradesh,MIT Pune
+81,70.67,71.68,Artificial Intelligence and Data Science,Madhya Pradesh,MIT Pune
+87,64.78,67.79,Mechanical Engineering,Madhya Pradesh,IIT Kharagpur
+87,69.21,75.8,Information Technology,Madhya Pradesh,IIT Kanpur
+77,64.26,65.24,Electronics and Telecommunication,Maharashtra,SRM University
+79,92.86,84.39,Computer Science and Engineering,Maharashtra,IIT Kharagpur
+52,65.56,93.19,Chemical Engineering,Madhya Pradesh,Anna University
+77,89.88,64.94,Information Technology,Delhi,VJTI Mumbai
+52,61.92,59.65,Information Technology,Tamil Nadu,IIT Delhi
+94,97.93,55.81,Mechanical Engineering,Delhi,Jadavpur University
+83,88.44,80.81,Electrical Engineering,Rajasthan,IIT Bombay
+65,60.27,72.19,Chemical Engineering,Karnataka,NIT Trichy
+71,90.55,59.4,Mechanical Engineering,Delhi,MIT Pune
+81,80.56,82.65,Civil Engineering,Tamil Nadu,IIIT Hyderabad
+87,91.17,57.42,Computer Science and Engineering,Karnataka,Delhi Technological University
+57,80.89,77.71,Civil Engineering,West Bengal,Jadavpur University
+57,85.63,76.35,Computer Science and Engineering,Delhi,Delhi Technological University
+55,91.45,86.7,Civil Engineering,Andhra Pradesh,COEP Pune
+63,76.2,52.75,Mechanical Engineering,Tamil Nadu,IIT Kanpur
+81,60.11,94.38,Electrical Engineering,Tamil Nadu,IIT Kharagpur
+84,93.99,85.14,Artificial Intelligence and Data Science,Tamil Nadu,NIT Trichy
+59,75.23,60.8,Electrical Engineering,Karnataka,COEP Pune
+52,79.84,59.17,Electrical Engineering,Gujarat,PES University
+61,60.31,71.58,Mechanical Engineering,Uttar Pradesh,Shiv Nadar University
+98,79.68,90.87,Electronics and Telecommunication,Andhra Pradesh,PES University
+80,99.45,92.14,Chemical Engineering,Karnataka,IIT Delhi
+78,71.13,76.02,Computer Science and Engineering,Uttar Pradesh,Anna University
+54,75.81,93.03,Information Technology,Tamil Nadu,Shiv Nadar University
+74,87.48,50.27,Artificial Intelligence and Data Science,Karnataka,NIT Surathkal
+90,92.58,51.76,Information Technology,Maharashtra,VNIT Nagpur
+80,76.69,95.58,Mechanical Engineering,Uttar Pradesh,VNIT Nagpur
+70,72.38,88.76,Mechanical Engineering,Gujarat,SRM University
+69,97.5,72.53,Electrical Engineering,West Bengal,COEP Pune
+88,87.08,87.67,Information Technology,Maharashtra,IIT Kharagpur
+71,64.76,97.77,Mechanical Engineering,Rajasthan,Delhi Technological University
+53,62.76,88.6,Computer Science and Engineering,Madhya Pradesh,VJTI Mumbai
+62,79.34,92.11,Electronics and Telecommunication,Rajasthan,IIIT Hyderabad
+94,68.8,88.02,Computer Science and Engineering,Gujarat,Shiv Nadar University
+91,70.16,58.41,Electrical Engineering,Tamil Nadu,VJTI Mumbai
+99,95.1,91.67,Mechanical Engineering,Rajasthan,MIT Pune
+98,63.58,59.75,Electrical Engineering,Madhya Pradesh,Manipal Institute of Technology
+69,88.61,94.62,Mechanical Engineering,Rajasthan,IIIT Hyderabad
+62,70.84,72.93,Artificial Intelligence and Data Science,Tamil Nadu,Delhi Technological University
+66,90.41,83.84,Computer Science and Engineering,Gujarat,IIIT Hyderabad
+85,88.89,74.86,Electrical Engineering,Madhya Pradesh,Jadavpur University
+82,60.3,54.7,Computer Science and Engineering,Uttar Pradesh,IIT Delhi
+50,80.36,64.53,Artificial Intelligence and Data Science,Delhi,NIT Surathkal
+64,65.57,99.18,Electronics and Telecommunication,Maharashtra,BITS Pilani
+62,94.64,98.03,Artificial Intelligence and Data Science,Uttar Pradesh,IIT Kanpur
+66,94.85,66.02,Computer Science and Engineering,Maharashtra,Anna University
+73,76.73,99.8,Electrical Engineering,Karnataka,IIT Madras
+57,77.77,92.27,Electrical Engineering,Karnataka,BITS Pilani
+99,72.13,80.54,Mechanical Engineering,Gujarat,IIT Delhi
+76,88.66,52.01,Information Technology,Tamil Nadu,VNIT Nagpur
+94,74.34,95.06,Information Technology,Gujarat,Jadavpur University
+72,70.71,77.87,Information Technology,Uttar Pradesh,Delhi Technological University
+95,77.28,93.42,Chemical Engineering,Madhya Pradesh,NIT Trichy
+57,63.66,91.71,Computer Science and Engineering,Maharashtra,Manipal Institute of Technology
+57,89.86,91.64,Artificial Intelligence and Data Science,Tamil Nadu,VNIT Nagpur
+75,60.5,84.9,Civil Engineering,Delhi,Jadavpur University
+96,85.77,64.57,Artificial Intelligence and Data Science,Delhi,VJTI Mumbai
+62,67.31,66.8,Information Technology,Delhi,VJTI Mumbai
+88,69.29,65.42,Civil Engineering,Delhi,IIIT Hyderabad
+86,85.42,51.0,Artificial Intelligence and Data Science,Rajasthan,IIIT Hyderabad
+98,99.71,79.12,Mechanical Engineering,Maharashtra,IIT Madras
+77,91.1,84.93,Mechanical Engineering,Rajasthan,VJTI Mumbai
+74,69.03,92.68,Electronics and Telecommunication,Rajasthan,Shiv Nadar University
+65,67.04,57.01,Artificial Intelligence and Data Science,Gujarat,IIT Bombay
+51,94.64,77.2,Information Technology,Gujarat,BITS Pilani
+67,77.76,50.4,Information Technology,West Bengal,NIT Trichy
+66,65.48,54.75,Chemical Engineering,Uttar Pradesh,BITS Pilani
+79,94.48,52.71,Electrical Engineering,Gujarat,Anna University
+88,92.64,86.27,Computer Science and Engineering,Karnataka,IIT Madras
+62,99.35,54.05,Civil Engineering,Karnataka,IIT Madras
+81,96.38,85.82,Artificial Intelligence and Data Science,West Bengal,NIT Surathkal
+99,94.06,62.48,Computer Science and Engineering,Uttar Pradesh,Delhi Technological University
+78,62.1,93.88,Electrical Engineering,West Bengal,NIT Surathkal
+95,64.18,90.65,Electronics and Telecommunication,Madhya Pradesh,NIT Trichy
+79,82.75,97.88,Information Technology,Madhya Pradesh,Shiv Nadar University
+67,81.25,94.18,Mechanical Engineering,Rajasthan,IIT Madras
+62,78.31,96.66,Civil Engineering,Maharashtra,Delhi Technological University
+92,75.87,92.93,Civil Engineering,Madhya Pradesh,IIIT Hyderabad
+70,77.24,84.66,Electronics and Telecommunication,Madhya Pradesh,Delhi Technological University
+79,82.77,58.51,Computer Science and Engineering,Gujarat,Jadavpur University
+70,60.08,63.58,Civil Engineering,Gujarat,Delhi Technological University
+97,70.43,60.63,Mechanical Engineering,Tamil Nadu,MIT Pune
+66,80.73,80.17,Chemical Engineering,Andhra Pradesh,IIIT Hyderabad
+89,88.88,75.18,Chemical Engineering,Rajasthan,IIT Bombay
+68,66.96,93.35,Civil Engineering,Karnataka,NIT Trichy
+64,81.87,97.62,Electronics and Telecommunication,Gujarat,COEP Pune
+58,88.57,70.24,Civil Engineering,Delhi,Shiv Nadar University
+59,77.78,75.31,Chemical Engineering,Uttar Pradesh,VJTI Mumbai
+93,61.08,98.57,Information Technology,Karnataka,IIT Madras
+80,77.97,63.81,Mechanical Engineering,Tamil Nadu,COEP Pune
+72,71.85,89.61,Computer Science and Engineering,West Bengal,Delhi Technological University
+79,97.18,61.26,Civil Engineering,Maharashtra,NIT Surathkal
+82,64.98,84.07,Computer Science and Engineering,Tamil Nadu,NIT Surathkal
+58,86.09,62.68,Chemical Engineering,Madhya Pradesh,IIT Bombay
+96,62.11,94.18,Computer Science and Engineering,Andhra Pradesh,Jadavpur University
+50,77.84,78.07,Electronics and Telecommunication,Tamil Nadu,IIT Kanpur
+93,82.15,59.29,Chemical Engineering,Andhra Pradesh,IIIT Hyderabad
+84,71.92,61.22,Mechanical Engineering,Uttar Pradesh,IIIT Hyderabad
+60,78.2,74.69,Electronics and Telecommunication,Uttar Pradesh,VJTI Mumbai
+83,66.54,98.07,Electronics and Telecommunication,Karnataka,Delhi Technological University
+65,72.16,88.47,Chemical Engineering,Rajasthan,Jadavpur University
+58,84.84,74.41,Civil Engineering,Rajasthan,IIT Delhi
+81,72.07,66.88,Mechanical Engineering,Tamil Nadu,COEP Pune
+64,95.98,77.46,Computer Science and Engineering,Uttar Pradesh,NIT Surathkal
+61,85.13,87.41,Information Technology,Madhya Pradesh,IIIT Hyderabad
+82,77.54,89.19,Computer Science and Engineering,Andhra Pradesh,MIT Pune
+94,61.55,66.23,Computer Science and Engineering,Delhi,IIT Delhi
+63,79.98,86.05,Information Technology,Andhra Pradesh,IIT Madras
+57,90.58,82.88,Mechanical Engineering,Uttar Pradesh,IIIT Hyderabad
+57,70.62,97.95,Artificial Intelligence and Data Science,Madhya Pradesh,BITS Pilani
+76,92.26,96.55,Civil Engineering,Tamil Nadu,IIT Madras
+61,70.07,89.46,Electrical Engineering,West Bengal,NIT Trichy
+50,92.94,86.16,Computer Science and Engineering,Karnataka,VNIT Nagpur
+92,63.41,63.7,Electrical Engineering,Andhra Pradesh,VJTI Mumbai
+89,94.64,92.29,Electronics and Telecommunication,Delhi,IIT Delhi
+91,79.96,71.37,Chemical Engineering,Andhra Pradesh,BITS Pilani
+60,71.86,63.61,Mechanical Engineering,Maharashtra,MIT Pune
+88,70.6,69.2,Information Technology,Andhra Pradesh,COEP Pune
+92,77.28,91.79,Information Technology,Tamil Nadu,NIT Surathkal
+80,99.95,57.43,Chemical Engineering,Andhra Pradesh,VJTI Mumbai
+66,68.81,72.8,Artificial Intelligence and Data Science,West Bengal,Shiv Nadar University
+82,64.13,74.61,Chemical Engineering,Maharashtra,SRM University
+81,83.4,51.83,Computer Science and Engineering,Tamil Nadu,IIIT Hyderabad
+78,79.54,59.79,Information Technology,Tamil Nadu,Manipal Institute of Technology
+70,80.96,91.33,Electronics and Telecommunication,Delhi,NIT Surathkal
+70,86.67,91.53,Computer Science and Engineering,Uttar Pradesh,Anna University
+89,70.68,64.62,Electronics and Telecommunication,Maharashtra,IIT Kharagpur
+72,96.42,93.74,Electronics and Telecommunication,Karnataka,IIIT Hyderabad
+55,77.42,88.58,Mechanical Engineering,Andhra Pradesh,VNIT Nagpur
+71,65.16,70.89,Chemical Engineering,Tamil Nadu,Delhi Technological University
+99,89.68,87.41,Civil Engineering,Delhi,BITS Pilani
+87,85.72,98.06,Chemical Engineering,Uttar Pradesh,IIT Delhi
+86,72.63,72.94,Information Technology,Maharashtra,MIT Pune
+94,84.85,61.92,Chemical Engineering,Karnataka,IIT Madras
+57,68.79,97.08,Computer Science and Engineering,Karnataka,IIT Delhi
+90,77.79,80.18,Civil Engineering,Uttar Pradesh,Jadavpur University
+98,95.97,55.26,Artificial Intelligence and Data Science,Tamil Nadu,IIT Madras
+84,65.34,78.63,Mechanical Engineering,Tamil Nadu,IIT Bombay
+60,75.46,75.02,Computer Science and Engineering,Madhya Pradesh,Manipal Institute of Technology
+73,92.84,92.77,Computer Science and Engineering,Uttar Pradesh,IIT Bombay
+98,98.77,76.53,Artificial Intelligence and Data Science,Delhi,Manipal Institute of Technology
+70,78.15,62.76,Chemical Engineering,Maharashtra,BITS Pilani
+51,80.27,83.78,Electrical Engineering,Andhra Pradesh,Anna University
+89,82.88,77.12,Civil Engineering,Maharashtra,VNIT Nagpur
+68,97.28,61.65,Computer Science and Engineering,Delhi,IIT Delhi
+88,94.32,78.68,Information Technology,Delhi,IIT Delhi
+77,66.82,91.07,Computer Science and Engineering,Rajasthan,IIT Kanpur
+66,77.47,51.43,Chemical Engineering,Karnataka,IIT Kharagpur
+55,78.56,81.54,Civil Engineering,Delhi,Anna University
+68,91.56,67.48,Mechanical Engineering,Delhi,SRM University
+87,84.11,64.63,Artificial Intelligence and Data Science,Tamil Nadu,IIT Kanpur
+77,86.16,69.63,Electrical Engineering,West Bengal,VJTI Mumbai
+51,99.92,67.1,Information Technology,Delhi,Jadavpur University
+87,63.0,91.6,Electrical Engineering,Maharashtra,IIT Kharagpur
+86,68.92,63.74,Artificial Intelligence and Data Science,Maharashtra,IIT Kharagpur
+53,76.31,86.65,Chemical Engineering,Delhi,PES University
+71,73.91,54.7,Computer Science and Engineering,Karnataka,IIIT Hyderabad
+75,60.87,97.56,Computer Science and Engineering,Rajasthan,Jadavpur University
+98,63.67,81.11,Electronics and Telecommunication,Karnataka,SRM University
+92,87.23,85.33,Chemical Engineering,West Bengal,IIT Kanpur
+85,95.16,64.9,Chemical Engineering,Madhya Pradesh,Anna University
+62,80.56,70.6,Artificial Intelligence and Data Science,West Bengal,IIIT Hyderabad
+81,81.56,61.19,Chemical Engineering,Maharashtra,Shiv Nadar University
+66,70.2,96.62,Computer Science and Engineering,Andhra Pradesh,NIT Surathkal
+90,90.71,74.4,Mechanical Engineering,Uttar Pradesh,NIT Trichy
+85,90.06,81.52,Civil Engineering,West Bengal,BITS Pilani
+95,83.53,86.71,Civil Engineering,Tamil Nadu,IIT Madras
+68,68.5,68.55,Electrical Engineering,Delhi,SRM University
+84,63.88,86.0,Artificial Intelligence and Data Science,West Bengal,Shiv Nadar University
+95,62.57,83.79,Civil Engineering,Madhya Pradesh,VNIT Nagpur
+89,83.7,85.28,Information Technology,Delhi,Shiv Nadar University
+77,92.99,74.46,Artificial Intelligence and Data Science,Gujarat,COEP Pune
+50,94.32,69.14,Civil Engineering,Gujarat,Anna University
+91,78.54,61.1,Electronics and Telecommunication,Uttar Pradesh,Anna University
+67,91.36,91.22,Information Technology,West Bengal,IIT Delhi
+97,97.87,80.41,Mechanical Engineering,Karnataka,COEP Pune
+89,71.0,72.21,Electronics and Telecommunication,West Bengal,BITS Pilani
+82,75.91,97.19,Civil Engineering,Madhya Pradesh,Jadavpur University
+61,97.25,52.39,Civil Engineering,Andhra Pradesh,MIT Pune
+57,73.53,92.5,Civil Engineering,Andhra Pradesh,Manipal Institute of Technology
+73,96.55,99.87,Computer Science and Engineering,West Bengal,Jadavpur University
+65,99.23,94.34,Chemical Engineering,Delhi,PES University
+99,86.47,90.51,Artificial Intelligence and Data Science,West Bengal,IIT Kanpur
+53,92.67,68.71,Civil Engineering,Rajasthan,PES University
+87,89.97,61.56,Chemical Engineering,Karnataka,Shiv Nadar University
+93,87.97,86.74,Electronics and Telecommunication,Tamil Nadu,NIT Surathkal
+76,72.27,65.23,Chemical Engineering,Rajasthan,Jadavpur University
+58,62.28,58.8,Electronics and Telecommunication,Maharashtra,MIT Pune
+96,73.72,89.32,Chemical Engineering,Andhra Pradesh,BITS Pilani
+65,86.67,65.62,Civil Engineering,Maharashtra,VNIT Nagpur
+61,64.1,95.71,Electronics and Telecommunication,Tamil Nadu,Manipal Institute of Technology
+80,60.48,92.02,Chemical Engineering,Tamil Nadu,Delhi Technological University
+73,65.59,92.37,Artificial Intelligence and Data Science,Uttar Pradesh,MIT Pune
+63,88.62,88.57,Information Technology,Tamil Nadu,Delhi Technological University
+94,98.9,94.04,Electronics and Telecommunication,West Bengal,BITS Pilani
+74,99.31,90.28,Electronics and Telecommunication,Uttar Pradesh,IIT Bombay
+83,79.75,80.12,Chemical Engineering,Andhra Pradesh,IIIT Hyderabad
+52,94.77,64.79,Electrical Engineering,West Bengal,NIT Surathkal
+73,89.47,94.4,Electrical Engineering,Andhra Pradesh,Delhi Technological University
+91,80.04,92.02,Electronics and Telecommunication,Andhra Pradesh,Manipal Institute of Technology
+58,82.9,73.64,Artificial Intelligence and Data Science,Maharashtra,IIT Kharagpur
+75,65.49,51.95,Artificial Intelligence and Data Science,Tamil Nadu,COEP Pune
+69,97.5,81.92,Mechanical Engineering,Gujarat,IIT Bombay
+89,74.07,52.53,Information Technology,West Bengal,Manipal Institute of Technology
+59,77.84,96.3,Chemical Engineering,Tamil Nadu,MIT Pune
+68,86.86,98.07,Computer Science and Engineering,Gujarat,BITS Pilani
+52,73.35,59.47,Chemical Engineering,Gujarat,IIIT Hyderabad
+73,70.17,83.81,Mechanical Engineering,Gujarat,BITS Pilani
+54,85.24,54.61,Mechanical Engineering,Gujarat,BITS Pilani
+52,61.0,86.47,Chemical Engineering,Rajasthan,IIT Kharagpur
+76,88.82,67.36,Chemical Engineering,Gujarat,IIT Bombay
+65,80.56,84.05,Electrical Engineering,West Bengal,BITS Pilani
+98,84.22,68.64,Artificial Intelligence and Data Science,Maharashtra,Manipal Institute of Technology
+64,85.27,57.28,Chemical Engineering,Gujarat,IIIT Hyderabad
+84,81.08,70.3,Electrical Engineering,Delhi,IIT Delhi
+61,83.3,55.63,Artificial Intelligence and Data Science,West Bengal,IIT Kanpur
+90,87.34,78.84,Computer Science and Engineering,Maharashtra,Manipal Institute of Technology
+93,90.12,52.05,Mechanical Engineering,Karnataka,IIIT Hyderabad
+75,89.09,76.36,Chemical Engineering,Delhi,MIT Pune
+96,94.78,94.31,Chemical Engineering,Tamil Nadu,Shiv Nadar University
+83,67.58,91.89,Civil Engineering,West Bengal,NIT Surathkal
+72,76.04,94.13,Electronics and Telecommunication,Karnataka,IIT Kharagpur
+80,97.9,96.09,Mechanical Engineering,Gujarat,Anna University
+99,75.86,55.23,Computer Science and Engineering,Rajasthan,IIT Kanpur
+69,64.99,56.44,Mechanical Engineering,Uttar Pradesh,VJTI Mumbai
+61,81.01,77.84,Civil Engineering,Tamil Nadu,IIT Delhi
+72,64.38,94.69,Mechanical Engineering,Madhya Pradesh,Anna University
+53,68.11,98.71,Electronics and Telecommunication,Tamil Nadu,IIT Madras
+72,99.92,52.31,Mechanical Engineering,West Bengal,SRM University
+97,81.65,67.79,Computer Science and Engineering,Rajasthan,COEP Pune
+97,71.36,60.64,Chemical Engineering,Andhra Pradesh,Shiv Nadar University
+50,99.78,87.79,Computer Science and Engineering,Delhi,IIT Madras
+74,98.65,82.0,Chemical Engineering,Andhra Pradesh,VJTI Mumbai
+51,77.63,55.99,Chemical Engineering,Gujarat,PES University
+79,70.41,74.17,Artificial Intelligence and Data Science,Andhra Pradesh,IIT Madras
+52,93.53,84.27,Information Technology,Tamil Nadu,IIT Bombay
+70,88.62,88.94,Civil Engineering,Uttar Pradesh,NIT Trichy
+74,87.47,51.0,Computer Science and Engineering,Tamil Nadu,BITS Pilani
+69,95.72,94.51,Artificial Intelligence and Data Science,Maharashtra,NIT Trichy
+98,87.57,78.46,Civil Engineering,Rajasthan,IIT Delhi
+71,71.35,90.59,Computer Science and Engineering,Maharashtra,IIT Kharagpur
+70,87.75,90.39,Electronics and Telecommunication,Madhya Pradesh,Anna University
+82,72.23,59.49,Electronics and Telecommunication,Andhra Pradesh,MIT Pune
+87,90.36,55.51,Chemical Engineering,Delhi,Shiv Nadar University
+64,84.78,86.06,Mechanical Engineering,Uttar Pradesh,IIT Kanpur
+95,63.1,57.82,Information Technology,Madhya Pradesh,Jadavpur University
+64,80.51,92.49,Computer Science and Engineering,Uttar Pradesh,NIT Trichy
+95,73.73,86.3,Mechanical Engineering,Delhi,VNIT Nagpur
+74,73.14,92.08,Chemical Engineering,Delhi,IIT Delhi
+70,84.08,64.95,Information Technology,Rajasthan,Manipal Institute of Technology
+73,72.89,65.83,Mechanical Engineering,West Bengal,IIT Kanpur
+54,91.07,83.55,Civil Engineering,West Bengal,COEP Pune
+55,62.83,51.57,Electronics and Telecommunication,Uttar Pradesh,NIT Trichy
+98,86.41,86.32,Information Technology,Delhi,IIT Bombay
+92,92.36,91.78,Electrical Engineering,Gujarat,IIT Kharagpur
+97,86.91,70.75,Information Technology,Gujarat,PES University
+93,79.88,88.24,Civil Engineering,West Bengal,NIT Trichy
+96,98.0,58.73,Mechanical Engineering,Andhra Pradesh,Jadavpur University
+72,71.99,66.11,Mechanical Engineering,Madhya Pradesh,IIT Delhi
+53,60.77,98.71,Mechanical Engineering,Karnataka,Anna University
+76,77.28,99.31,Electronics and Telecommunication,Delhi,BITS Pilani
+67,61.32,75.63,Computer Science and Engineering,Karnataka,IIT Delhi
+70,98.15,96.7,Computer Science and Engineering,Andhra Pradesh,BITS Pilani
+77,68.39,76.13,Civil Engineering,Karnataka,IIT Bombay
+84,91.55,64.58,Electrical Engineering,Gujarat,Manipal Institute of Technology
+71,90.98,63.34,Mechanical Engineering,Tamil Nadu,IIT Delhi
+89,68.71,96.47,Civil Engineering,Rajasthan,NIT Trichy
+72,84.84,58.62,Civil Engineering,Uttar Pradesh,VJTI Mumbai
+52,61.92,78.98,Mechanical Engineering,Uttar Pradesh,MIT Pune
+89,79.34,77.77,Civil Engineering,Rajasthan,SRM University
+99,60.59,86.97,Electronics and Telecommunication,Andhra Pradesh,IIT Kanpur
+59,96.84,74.96,Electronics and Telecommunication,Karnataka,IIT Kharagpur
+74,99.03,63.61,Computer Science and Engineering,Tamil Nadu,SRM University
+98,68.89,58.47,Computer Science and Engineering,Karnataka,IIT Kanpur
+57,68.32,81.03,Chemical Engineering,Uttar Pradesh,VJTI Mumbai
+60,90.14,85.94,Mechanical Engineering,West Bengal,NIT Trichy
+54,70.13,78.47,Mechanical Engineering,Uttar Pradesh,IIT Madras
+94,95.79,86.91,Electrical Engineering,Uttar Pradesh,Delhi Technological University
+86,82.95,57.07,Artificial Intelligence and Data Science,Delhi,IIT Bombay
+94,74.03,94.11,Electrical Engineering,Andhra Pradesh,NIT Surathkal
+87,93.3,79.11,Mechanical Engineering,Karnataka,VJTI Mumbai
+78,79.73,56.34,Civil Engineering,Tamil Nadu,Delhi Technological University
+54,96.46,73.09,Mechanical Engineering,Karnataka,BITS Pilani
+58,97.11,92.23,Information Technology,Maharashtra,Shiv Nadar University
+97,66.62,94.87,Chemical Engineering,Tamil Nadu,Delhi Technological University
+51,60.09,63.23,Artificial Intelligence and Data Science,Tamil Nadu,IIT Kharagpur
+50,99.35,85.56,Electronics and Telecommunication,Madhya Pradesh,IIT Madras
+89,96.24,55.0,Artificial Intelligence and Data Science,Maharashtra,VJTI Mumbai
+79,62.22,51.68,Civil Engineering,Tamil Nadu,IIT Kharagpur
+60,93.31,78.01,Electrical Engineering,Karnataka,VNIT Nagpur
+77,78.31,84.73,Electronics and Telecommunication,Uttar Pradesh,IIT Delhi
+93,70.36,89.78,Chemical Engineering,West Bengal,PES University
+61,95.14,67.01,Civil Engineering,Rajasthan,IIT Bombay
+88,67.86,50.33,Chemical Engineering,Madhya Pradesh,IIT Bombay
+75,97.88,73.97,Electrical Engineering,Gujarat,IIT Kharagpur
+62,68.22,50.79,Mechanical Engineering,Gujarat,Manipal Institute of Technology
+57,84.54,54.6,Chemical Engineering,Delhi,SRM University
+77,68.92,66.33,Chemical Engineering,Uttar Pradesh,NIT Trichy
+79,81.82,71.85,Electrical Engineering,Gujarat,BITS Pilani
+58,87.35,63.97,Electronics and Telecommunication,Rajasthan,IIIT Hyderabad
+88,67.61,79.09,Chemical Engineering,Maharashtra,Shiv Nadar University
+80,80.83,52.77,Artificial Intelligence and Data Science,Andhra Pradesh,Delhi Technological University
+70,78.76,57.23,Electronics and Telecommunication,Madhya Pradesh,VJTI Mumbai
+96,62.84,84.76,Information Technology,Gujarat,SRM University
+83,92.72,57.11,Mechanical Engineering,Tamil Nadu,MIT Pune
+80,73.42,81.98,Electrical Engineering,Tamil Nadu,Manipal Institute of Technology
+74,82.98,52.73,Information Technology,Madhya Pradesh,COEP Pune
+61,80.59,70.37,Electrical Engineering,Tamil Nadu,NIT Trichy
+50,80.53,58.87,Computer Science and Engineering,Gujarat,NIT Trichy
+71,64.29,55.48,Information Technology,Andhra Pradesh,Anna University
+89,76.94,78.35,Information Technology,Madhya Pradesh,IIT Madras
+86,78.09,96.41,Electronics and Telecommunication,Rajasthan,Jadavpur University
+96,89.34,52.74,Electronics and Telecommunication,Gujarat,PES University
+50,93.59,71.07,Electronics and Telecommunication,Andhra Pradesh,BITS Pilani
+50,81.79,85.37,Information Technology,Maharashtra,IIT Kharagpur
+91,63.47,73.13,Information Technology,Gujarat,NIT Trichy
+91,69.47,90.32,Chemical Engineering,West Bengal,Manipal Institute of Technology
+70,66.6,58.98,Artificial Intelligence and Data Science,Rajasthan,MIT Pune
+64,64.98,97.97,Mechanical Engineering,Delhi,IIT Kharagpur
+66,74.63,69.25,Chemical Engineering,Tamil Nadu,Jadavpur University
+71,69.17,67.08,Civil Engineering,Karnataka,IIT Kharagpur
+87,68.73,93.72,Civil Engineering,Madhya Pradesh,SRM University
+84,62.19,78.19,Civil Engineering,Andhra Pradesh,IIT Madras
+94,60.71,75.82,Information Technology,Madhya Pradesh,IIT Bombay
+65,64.11,86.34,Information Technology,Delhi,VNIT Nagpur
+57,66.89,78.99,Electronics and Telecommunication,Karnataka,IIT Kanpur
+96,77.24,58.12,Electronics and Telecommunication,Uttar Pradesh,Anna University
+66,80.42,83.7,Electronics and Telecommunication,West Bengal,PES University
+66,65.62,56.67,Electronics and Telecommunication,Gujarat,Jadavpur University
+75,76.99,90.28,Artificial Intelligence and Data Science,West Bengal,MIT Pune
+62,73.67,99.48,Civil Engineering,West Bengal,Anna University
+66,67.34,68.87,Civil Engineering,Madhya Pradesh,IIIT Hyderabad
+87,60.27,72.23,Chemical Engineering,Uttar Pradesh,IIT Kanpur
+66,78.68,52.32,Electronics and Telecommunication,West Bengal,MIT Pune
+97,87.42,50.69,Chemical Engineering,Rajasthan,IIIT Hyderabad
+63,69.05,96.06,Electronics and Telecommunication,Madhya Pradesh,IIT Bombay
+94,65.27,56.43,Computer Science and Engineering,Uttar Pradesh,NIT Surathkal
+55,95.47,72.28,Artificial Intelligence and Data Science,Gujarat,IIT Kanpur
+84,71.0,90.76,Mechanical Engineering,Rajasthan,VJTI Mumbai
+95,68.94,94.46,Electronics and Telecommunication,Maharashtra,NIT Surathkal
+63,94.28,75.96,Mechanical Engineering,Rajasthan,MIT Pune
+96,92.68,78.25,Mechanical Engineering,West Bengal,NIT Surathkal
+57,77.93,83.48,Computer Science and Engineering,Tamil Nadu,IIT Bombay
+64,79.56,98.06,Civil Engineering,Andhra Pradesh,IIT Kanpur
+76,68.71,80.13,Mechanical Engineering,Madhya Pradesh,IIT Kanpur
+62,63.13,77.97,Computer Science and Engineering,Rajasthan,COEP Pune
+98,82.93,50.73,Artificial Intelligence and Data Science,Andhra Pradesh,IIT Kharagpur
+80,63.93,54.05,Artificial Intelligence and Data Science,Delhi,Shiv Nadar University
+84,77.97,78.85,Mechanical Engineering,Madhya Pradesh,COEP Pune
+55,97.61,96.8,Electrical Engineering,Gujarat,Shiv Nadar University
+54,98.1,93.33,Information Technology,Karnataka,IIT Delhi
+71,69.57,99.12,Information Technology,Madhya Pradesh,IIT Madras
+98,84.96,76.39,Electronics and Telecommunication,West Bengal,VJTI Mumbai
+72,78.96,89.39,Computer Science and Engineering,Gujarat,VJTI Mumbai
+74,95.02,92.01,Information Technology,Maharashtra,Manipal Institute of Technology
+83,70.85,82.4,Electrical Engineering,Maharashtra,NIT Trichy
+75,60.15,66.93,Computer Science and Engineering,Rajasthan,NIT Surathkal
+96,66.5,73.49,Mechanical Engineering,Rajasthan,IIIT Hyderabad
+54,73.98,92.89,Electrical Engineering,Madhya Pradesh,NIT Trichy
+75,72.63,64.92,Mechanical Engineering,Tamil Nadu,IIIT Hyderabad
+69,91.65,96.18,Computer Science and Engineering,Madhya Pradesh,VJTI Mumbai
+55,87.22,61.49,Chemical Engineering,Andhra Pradesh,SRM University
+55,71.98,87.47,Electronics and Telecommunication,Karnataka,Delhi Technological University
+99,78.31,81.52,Artificial Intelligence and Data Science,Tamil Nadu,SRM University
+67,63.82,87.47,Computer Science and Engineering,Maharashtra,BITS Pilani
+53,95.92,71.86,Electronics and Telecommunication,West Bengal,IIT Kharagpur
+66,97.41,96.62,Chemical Engineering,West Bengal,SRM University
+63,99.18,81.62,Artificial Intelligence and Data Science,Tamil Nadu,IIT Kharagpur
+63,94.73,64.41,Civil Engineering,Karnataka,Anna University
+62,66.96,81.92,Electrical Engineering,Delhi,MIT Pune
+56,61.85,64.34,Civil Engineering,Maharashtra,VNIT Nagpur
+93,83.18,64.68,Chemical Engineering,Madhya Pradesh,PES University
+64,96.5,69.98,Chemical Engineering,Gujarat,COEP Pune
+68,67.09,92.61,Electrical Engineering,Andhra Pradesh,VJTI Mumbai
+92,60.28,75.01,Mechanical Engineering,Madhya Pradesh,NIT Surathkal
+96,92.21,83.94,Electronics and Telecommunication,Gujarat,IIT Delhi
+93,63.07,69.59,Electronics and Telecommunication,Rajasthan,Manipal Institute of Technology
+84,76.54,63.18,Artificial Intelligence and Data Science,Andhra Pradesh,COEP Pune
+66,87.15,97.72,Chemical Engineering,Madhya Pradesh,IIIT Hyderabad
+84,69.47,80.17,Information Technology,Gujarat,NIT Surathkal
+68,63.36,96.69,Electronics and Telecommunication,Uttar Pradesh,IIT Bombay
+69,90.79,60.17,Civil Engineering,Rajasthan,Delhi Technological University
+85,85.2,57.34,Artificial Intelligence and Data Science,Andhra Pradesh,MIT Pune
+84,99.53,92.78,Information Technology,Maharashtra,IIT Kharagpur
+81,73.77,84.04,Electrical Engineering,Uttar Pradesh,BITS Pilani
+97,62.47,59.33,Electronics and Telecommunication,Madhya Pradesh,VNIT Nagpur
+93,89.37,63.47,Mechanical Engineering,Maharashtra,IIT Kharagpur
+89,80.86,90.03,Electronics and Telecommunication,West Bengal,COEP Pune
+73,68.53,72.69,Electronics and Telecommunication,West Bengal,NIT Trichy
+66,91.26,83.52,Artificial Intelligence and Data Science,Uttar Pradesh,IIT Kharagpur
+56,68.15,65.91,Electrical Engineering,West Bengal,IIT Bombay
+92,70.42,69.06,Electrical Engineering,Karnataka,MIT Pune
+99,63.7,99.53,Electrical Engineering,Uttar Pradesh,VNIT Nagpur
+50,75.97,62.38,Civil Engineering,Delhi,Delhi Technological University
+84,76.75,75.32,Information Technology,Maharashtra,NIT Trichy
+81,80.58,92.21,Civil Engineering,Andhra Pradesh,PES University
+85,88.35,61.96,Electronics and Telecommunication,Karnataka,Jadavpur University
+62,96.23,70.76,Mechanical Engineering,West Bengal,IIT Madras
+55,65.51,80.75,Electronics and Telecommunication,Delhi,VJTI Mumbai
+63,62.17,74.05,Mechanical Engineering,Uttar Pradesh,Manipal Institute of Technology
+86,60.74,72.97,Electronics and Telecommunication,Uttar Pradesh,COEP Pune
+97,65.74,68.12,Electrical Engineering,Tamil Nadu,IIIT Hyderabad
+64,86.31,79.33,Artificial Intelligence and Data Science,West Bengal,VNIT Nagpur
+96,89.09,81.21,Information Technology,Delhi,IIT Kanpur
+53,91.45,82.66,Chemical Engineering,Delhi,COEP Pune
+89,69.75,53.52,Electrical Engineering,Rajasthan,BITS Pilani
+65,72.23,81.55,Mechanical Engineering,Madhya Pradesh,Shiv Nadar University
+77,79.32,97.65,Electrical Engineering,Uttar Pradesh,IIT Kanpur
+65,62.53,77.04,Civil Engineering,West Bengal,PES University
+53,84.44,85.76,Artificial Intelligence and Data Science,Rajasthan,VNIT Nagpur
+94,99.34,77.83,Information Technology,Madhya Pradesh,COEP Pune
+75,74.43,92.73,Computer Science and Engineering,West Bengal,NIT Surathkal
+77,90.11,96.47,Chemical Engineering,Uttar Pradesh,BITS Pilani
+81,80.0,59.21,Information Technology,West Bengal,IIT Bombay
+94,65.11,71.84,Electrical Engineering,Tamil Nadu,BITS Pilani
+51,83.28,69.62,Artificial Intelligence and Data Science,Karnataka,IIIT Hyderabad
+80,71.99,70.26,Electrical Engineering,Karnataka,Jadavpur University
+52,61.38,56.27,Artificial Intelligence and Data Science,Madhya Pradesh,IIT Kanpur
+57,85.39,90.67,Electronics and Telecommunication,Andhra Pradesh,IIT Delhi
+73,94.35,51.79,Mechanical Engineering,Rajasthan,Manipal Institute of Technology
+64,73.79,76.41,Electronics and Telecommunication,Madhya Pradesh,Manipal Institute of Technology
+92,75.61,83.09,Computer Science and Engineering,West Bengal,BITS Pilani
+80,95.63,60.37,Information Technology,Rajasthan,IIT Kanpur
+58,92.54,95.28,Chemical Engineering,West Bengal,IIT Madras
+88,88.59,91.92,Mechanical Engineering,Andhra Pradesh,IIIT Hyderabad
+94,69.95,73.55,Chemical Engineering,Uttar Pradesh,IIIT Hyderabad
+51,96.4,70.55,Artificial Intelligence and Data Science,Maharashtra,IIT Madras
+57,66.18,61.83,Electrical Engineering,Karnataka,Delhi Technological University
+56,85.06,86.49,Chemical Engineering,Rajasthan,BITS Pilani
+93,61.15,56.59,Information Technology,Tamil Nadu,Anna University
+88,85.74,84.01,Electrical Engineering,Uttar Pradesh,IIT Delhi
+91,71.08,92.11,Artificial Intelligence and Data Science,Tamil Nadu,Manipal Institute of Technology
+65,77.98,61.42,Chemical Engineering,Gujarat,Anna University
+84,73.81,93.31,Electronics and Telecommunication,Karnataka,Manipal Institute of Technology
+79,66.91,51.67,Computer Science and Engineering,Uttar Pradesh,BITS Pilani
+59,84.87,95.63,Computer Science and Engineering,West Bengal,Delhi Technological University
+87,95.27,55.92,Electronics and Telecommunication,Rajasthan,PES University
+67,98.35,82.28,Artificial Intelligence and Data Science,Delhi,VNIT Nagpur
+99,67.69,62.5,Mechanical Engineering,Madhya Pradesh,IIT Kharagpur
+54,88.69,91.82,Information Technology,Delhi,PES University
+78,86.57,75.61,Electrical Engineering,West Bengal,IIT Bombay
+88,73.73,56.76,Electronics and Telecommunication,Karnataka,IIT Bombay
+83,60.76,78.54,Artificial Intelligence and Data Science,West Bengal,IIT Kharagpur
+92,87.58,70.39,Chemical Engineering,Karnataka,VJTI Mumbai
+94,97.81,83.07,Computer Science and Engineering,Andhra Pradesh,SRM University
+72,85.28,94.09,Chemical Engineering,Rajasthan,VJTI Mumbai
+54,77.41,70.47,Civil Engineering,Tamil Nadu,IIT Kharagpur
+79,81.0,64.49,Artificial Intelligence and Data Science,Andhra Pradesh,IIT Kharagpur
+55,67.98,50.73,Electronics and Telecommunication,Maharashtra,IIT Delhi
+95,90.01,78.74,Electrical Engineering,Delhi,IIT Delhi
+93,89.85,70.11,Electronics and Telecommunication,Rajasthan,Anna University
+53,65.82,68.73,Artificial Intelligence and Data Science,Rajasthan,VJTI Mumbai
+78,95.11,59.14,Electrical Engineering,Rajasthan,Shiv Nadar University
+72,70.76,71.5,Computer Science and Engineering,Karnataka,SRM University
+55,99.28,99.21,Chemical Engineering,Tamil Nadu,Jadavpur University
+81,75.31,64.88,Chemical Engineering,Madhya Pradesh,PES University
+91,67.11,79.98,Artificial Intelligence and Data Science,Gujarat,IIT Bombay
+67,74.07,88.82,Chemical Engineering,Tamil Nadu,IIT Madras
+64,77.6,87.45,Artificial Intelligence and Data Science,Gujarat,Delhi Technological University
+89,62.77,66.44,Mechanical Engineering,Uttar Pradesh,SRM University
+81,83.12,80.54,Civil Engineering,Andhra Pradesh,VJTI Mumbai
+58,83.9,93.55,Computer Science and Engineering,Tamil Nadu,Shiv Nadar University
+86,89.55,50.77,Computer Science and Engineering,Maharashtra,NIT Trichy
+59,61.17,71.78,Computer Science and Engineering,Andhra Pradesh,Anna University
+69,81.64,61.21,Civil Engineering,Andhra Pradesh,COEP Pune
+55,62.12,69.43,Civil Engineering,Gujarat,COEP Pune
+97,88.04,70.8,Artificial Intelligence and Data Science,Delhi,NIT Trichy
+52,62.23,87.33,Chemical Engineering,Tamil Nadu,Jadavpur University
+91,96.46,54.69,Electronics and Telecommunication,Tamil Nadu,IIIT Hyderabad
+60,88.08,75.62,Civil Engineering,Uttar Pradesh,IIIT Hyderabad
+92,80.29,78.2,Civil Engineering,Gujarat,VNIT Nagpur
+66,77.66,74.7,Chemical Engineering,Maharashtra,Manipal Institute of Technology
+81,65.23,86.59,Electrical Engineering,Maharashtra,IIT Madras
+53,71.64,69.19,Electrical Engineering,Madhya Pradesh,Jadavpur University
+53,94.75,97.24,Computer Science and Engineering,West Bengal,VJTI Mumbai
+66,96.17,74.09,Civil Engineering,Rajasthan,IIT Kharagpur
+90,60.03,78.55,Electrical Engineering,Rajasthan,NIT Surathkal
+68,83.76,91.27,Mechanical Engineering,Karnataka,Jadavpur University
+54,88.76,63.76,Chemical Engineering,Maharashtra,COEP Pune
+81,84.74,53.76,Computer Science and Engineering,Uttar Pradesh,SRM University
+71,63.27,85.38,Civil Engineering,Rajasthan,Anna University
+55,68.71,74.15,Mechanical Engineering,Rajasthan,Anna University
+84,70.01,94.82,Civil Engineering,Maharashtra,SRM University
+71,93.26,99.12,Artificial Intelligence and Data Science,Karnataka,MIT Pune
+50,78.52,69.95,Civil Engineering,Tamil Nadu,IIT Kharagpur
+69,79.47,70.77,Electronics and Telecommunication,Karnataka,Manipal Institute of Technology
+71,97.39,70.39,Electrical Engineering,Madhya Pradesh,IIT Madras
+97,85.48,66.22,Computer Science and Engineering,Maharashtra,PES University
+60,95.94,89.08,Computer Science and Engineering,Gujarat,Anna University
+62,78.26,87.94,Electrical Engineering,Andhra Pradesh,IIT Bombay
+91,65.98,73.93,Mechanical Engineering,Madhya Pradesh,SRM University
+52,97.19,52.23,Electrical Engineering,Uttar Pradesh,Anna University
+58,78.34,65.47,Information Technology,Tamil Nadu,IIT Kharagpur
+61,67.26,64.61,Electrical Engineering,Tamil Nadu,IIIT Hyderabad
+72,72.09,90.55,Electrical Engineering,Karnataka,VNIT Nagpur
+63,62.03,54.38,Mechanical Engineering,West Bengal,IIT Kharagpur
+82,78.73,90.28,Artificial Intelligence and Data Science,Uttar Pradesh,IIT Madras
+67,94.12,83.45,Chemical Engineering,Maharashtra,IIT Kanpur
+98,97.33,86.61,Chemical Engineering,Maharashtra,IIT Bombay
+90,97.29,71.61,Civil Engineering,Rajasthan,Shiv Nadar University
+58,65.01,83.98,Electrical Engineering,Madhya Pradesh,IIT Kharagpur
+72,75.28,80.45,Computer Science and Engineering,Karnataka,IIT Kanpur
+59,61.13,88.44,Computer Science and Engineering,West Bengal,Shiv Nadar University
+68,94.2,72.33,Electrical Engineering,West Bengal,IIT Kharagpur
+96,74.35,73.64,Artificial Intelligence and Data Science,Madhya Pradesh,Manipal Institute of Technology
+54,85.24,82.17,Electronics and Telecommunication,Tamil Nadu,IIIT Hyderabad
+96,88.59,55.4,Information Technology,Rajasthan,Anna University
+72,77.19,71.81,Electrical Engineering,Gujarat,Delhi Technological University
+79,72.25,98.59,Electrical Engineering,Karnataka,Anna University
+74,98.48,51.88,Chemical Engineering,Rajasthan,MIT Pune
+77,98.57,65.8,Electrical Engineering,Karnataka,Shiv Nadar University
+83,71.57,65.7,Electronics and Telecommunication,Karnataka,Manipal Institute of Technology
+94,79.18,81.67,Computer Science and Engineering,Gujarat,NIT Trichy
+97,98.9,55.29,Information Technology,Gujarat,Shiv Nadar University
+96,60.19,81.42,Computer Science and Engineering,Maharashtra,SRM University
+74,76.5,54.75,Civil Engineering,Madhya Pradesh,SRM University
+59,64.02,54.75,Computer Science and Engineering,Andhra Pradesh,IIT Delhi
+63,80.36,86.4,Artificial Intelligence and Data Science,Delhi,VJTI Mumbai
+91,60.99,66.2,Chemical Engineering,Delhi,IIT Bombay
+95,76.27,98.86,Electrical Engineering,Tamil Nadu,Manipal Institute of Technology
+79,68.83,51.87,Computer Science and Engineering,Madhya Pradesh,IIT Bombay
+90,81.33,72.25,Information Technology,Rajasthan,IIT Kanpur
+74,99.83,55.66,Electrical Engineering,Madhya Pradesh,Delhi Technological University
+63,92.01,67.57,Civil Engineering,West Bengal,Anna University
+84,93.82,99.9,Civil Engineering,Karnataka,IIT Kharagpur
+97,85.4,94.43,Electronics and Telecommunication,Tamil Nadu,MIT Pune
+83,61.66,52.42,Computer Science and Engineering,Uttar Pradesh,IIT Bombay
+59,68.27,78.16,Information Technology,Karnataka,Jadavpur University
+84,96.99,82.38,Artificial Intelligence and Data Science,Uttar Pradesh,VNIT Nagpur
+60,74.64,60.47,Electronics and Telecommunication,Andhra Pradesh,IIT Bombay
+60,64.14,57.25,Civil Engineering,West Bengal,IIIT Hyderabad
+70,88.09,95.21,Mechanical Engineering,Rajasthan,COEP Pune
+70,71.98,98.43,Electrical Engineering,Delhi,VNIT Nagpur
+71,70.75,99.58,Electronics and Telecommunication,Maharashtra,BITS Pilani
+94,99.91,89.48,Civil Engineering,West Bengal,Anna University
+56,94.32,83.17,Artificial Intelligence and Data Science,Madhya Pradesh,PES University
+66,76.31,67.28,Computer Science and Engineering,Andhra Pradesh,Jadavpur University
+51,99.2,58.57,Artificial Intelligence and Data Science,Delhi,VJTI Mumbai
+61,86.0,53.95,Civil Engineering,Maharashtra,BITS Pilani
+91,89.67,84.66,Artificial Intelligence and Data Science,West Bengal,IIT Kharagpur
+67,61.26,89.23,Computer Science and Engineering,Rajasthan,PES University
+60,64.86,91.31,Civil Engineering,Tamil Nadu,PES University
+65,85.32,95.68,Electronics and Telecommunication,Uttar Pradesh,IIT Bombay
+98,95.95,93.99,Artificial Intelligence and Data Science,Gujarat,IIT Bombay
+67,84.94,99.98,Civil Engineering,Andhra Pradesh,IIT Madras
+84,65.36,62.2,Artificial Intelligence and Data Science,Gujarat,PES University
+75,64.63,88.16,Chemical Engineering,Madhya Pradesh,PES University
+65,93.76,79.32,Information Technology,Gujarat,COEP Pune
+55,65.57,63.06,Artificial Intelligence and Data Science,Gujarat,Jadavpur University
+93,80.8,99.09,Civil Engineering,West Bengal,IIIT Hyderabad
+92,61.48,94.89,Artificial Intelligence and Data Science,Madhya Pradesh,PES University
+96,63.23,56.42,Information Technology,Madhya Pradesh,IIT Kanpur
+96,86.89,51.31,Information Technology,Delhi,Delhi Technological University
+97,87.56,84.41,Computer Science and Engineering,Karnataka,MIT Pune
